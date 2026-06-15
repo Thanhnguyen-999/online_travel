@@ -1,0 +1,331 @@
+[
+  {
+    "id": "da-lat",
+    "name": "Đà Lạt",
+    "province": "Lâm Đồng",
+    "description": "Đà Lạt được mệnh danh là thành phố ngàn hoa với khí hậu mát mẻ quanh năm, nhiệt độ trung bình chỉ 18-22 độ C. Thành phố nằm trên cao nguyên Lâm Viên, bao quanh bởi rừng thông, hồ nước và những đồi chè xanh mướt. Du khách có thể dạo quanh hồ Xuân Hương, săn mây ở đồi chè Cầu Đất hay khám phá các quán cà phê ẩn mình giữa rừng thông. Đặc sản nơi đây gồm dâu tây, atiso, bánh tráng nướng và lẩu gà lá é trứ danh.",
+    "coverImageUrl": "https://picsum.photos/seed/dalat-cover/800/600",
+    "suitableSeasons": ["xuan", "dong"],
+    "maxGuests": 25,
+    "avgPricePerPersonPerDay": 850000,
+    "rating": 4.7,
+    "reviewCount": 215,
+    "isFeatured": true,
+    "tags": ["thành phố ngàn hoa", "săn mây", "nghỉ dưỡng", "cà phê đồi thông"],
+    "distancesKm": { "hanoi": 1400, "danang": 660, "hcm": 300 },
+    "unitPrices": {
+      "hotelPerRoomPerNight": 600000,
+      "foodPerPersonPerDay": 300000,
+      "entertainmentPerPersonPerDay": 200000
+    },
+    "media": [
+      { "id": "dalat-m1", "type": "photo", "url": "https://picsum.photos/seed/dalat-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-1/400/300", "caption": "Hồ Xuân Hương buổi sớm" },
+      { "id": "dalat-m2", "type": "photo", "url": "https://picsum.photos/seed/dalat-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-2/400/300", "caption": "Thung lũng Tình Yêu mùa hoa nở" },
+      { "id": "dalat-m3", "type": "photo", "url": "https://picsum.photos/seed/dalat-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-3/400/300", "caption": "Đồi chè Cầu Đất trong sương sớm" },
+      { "id": "dalat-m4", "type": "photo", "url": "https://picsum.photos/seed/dalat-4/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-4/400/300", "caption": "Ga Đà Lạt cổ kính" },
+      { "id": "dalat-m5", "type": "photo", "url": "https://picsum.photos/seed/dalat-5/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-5/400/300", "caption": "Quảng trường Lâm Viên về đêm" },
+      { "id": "dalat-m6", "type": "video", "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4", "thumbnailUrl": "https://picsum.photos/seed/dalat-video/400/300", "caption": "Video giới thiệu Đà Lạt" },
+      { "id": "dalat-m7", "type": "live", "url": "https://www.youtube.com/watch?v=jfKfPfyJRdk", "thumbnailUrl": "https://picsum.photos/seed/dalat-live/400/300", "caption": "Trực tiếp: Hồ Xuân Hương" }
+    ],
+    "route": [
+      { "order": 1, "mode": "xe khách", "instruction": "TP.HCM → Bảo Lộc theo QL20, qua đèo Bảo Lộc", "distanceKm": 190, "durationMin": 240 },
+      { "order": 2, "mode": "xe khách", "instruction": "Bảo Lộc → trung tâm Đà Lạt qua đèo Prenn", "distanceKm": 110, "durationMin": 180 }
+    ]
+  },
+  {
+    "id": "vinh-ha-long",
+    "name": "Vịnh Hạ Long",
+    "province": "Quảng Ninh",
+    "description": "Vịnh Hạ Long là di sản thiên nhiên thế giới được UNESCO công nhận với gần 2.000 hòn đảo đá vôi kỳ vĩ nổi trên mặt nước xanh ngọc bích. Du khách có thể ngủ đêm trên du thuyền, chèo kayak luồn qua các hang động và ngắm hoàng hôn giữa biển trời. Hang Sửng Sốt, đảo Ti Tốp và làng chài Cửa Vạn là những điểm dừng chân không thể bỏ qua. Hải sản tươi sống như chả mực Hạ Long, sá sùng và ngán biển là đặc sản nức tiếng của vùng vịnh.",
+    "coverImageUrl": "https://picsum.photos/seed/halong-cover/800/600",
+    "suitableSeasons": ["ha", "thu"],
+    "maxGuests": 30,
+    "avgPricePerPersonPerDay": 1100000,
+    "rating": 4.8,
+    "reviewCount": 289,
+    "isFeatured": true,
+    "tags": ["di sản thế giới", "du thuyền", "chèo kayak"],
+    "distancesKm": { "hanoi": 160, "danang": 900, "hcm": 1870 },
+    "unitPrices": {
+      "hotelPerRoomPerNight": 900000,
+      "foodPerPersonPerDay": 400000,
+      "entertainmentPerPersonPerDay": 350000
+    },
+    "media": [
+      { "id": "halong-m1", "type": "photo", "url": "https://picsum.photos/seed/halong-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-1/400/300", "caption": "Hòn Trống Mái giữa vịnh" },
+      { "id": "halong-m2", "type": "photo", "url": "https://picsum.photos/seed/halong-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-2/400/300", "caption": "Hang Sửng Sốt lung linh thạch nhũ" },
+      { "id": "halong-m3", "type": "photo", "url": "https://picsum.photos/seed/halong-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-3/400/300", "caption": "Toàn cảnh vịnh nhìn từ đảo Ti Tốp" },
+      { "id": "halong-m4", "type": "photo", "url": "https://picsum.photos/seed/halong-4/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-4/400/300", "caption": "Làng chài Cửa Vạn yên bình" },
+      { "id": "halong-m5", "type": "photo", "url": "https://picsum.photos/seed/halong-5/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-5/400/300", "caption": "Hoàng hôn trên bãi biển Bãi Cháy" },
+      { "id": "halong-m6", "type": "video", "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4", "thumbnailUrl": "https://picsum.photos/seed/halong-video/400/300", "caption": "Video giới thiệu Vịnh Hạ Long" },
+      { "id": "halong-m7", "type": "live", "url": "https://www.youtube.com/watch?v=jfKfPfyJRdk", "thumbnailUrl": "https://picsum.photos/seed/halong-live/400/300", "caption": "Trực tiếp: Vịnh Hạ Long" }
+    ],
+    "route": [
+      { "order": 1, "mode": "xe khách", "instruction": "Hà Nội → TP. Hạ Long theo cao tốc Hà Nội - Hải Phòng - Hạ Long", "distanceKm": 160, "durationMin": 150 },
+      { "order": 2, "mode": "taxi", "instruction": "Trung tâm Hạ Long → cảng tàu khách quốc tế Tuần Châu", "distanceKm": 8, "durationMin": 15 },
+      { "order": 3, "mode": "tàu cao tốc", "instruction": "Cảng Tuần Châu → tham quan các đảo và hang động trên vịnh", "distanceKm": 25, "durationMin": 240 }
+    ]
+  },
+  {
+    "id": "phu-quoc",
+    "name": "Phú Quốc",
+    "province": "Kiên Giang",
+    "description": "Phú Quốc - đảo ngọc lớn nhất Việt Nam - nổi tiếng với những bãi biển cát trắng mịn và làn nước trong xanh như Bãi Sao, Bãi Khem. Mùa khô từ tháng 11 đến tháng 4 là thời điểm lý tưởng để lặn ngắm san hô ở quần đảo An Thới và trải nghiệm cáp treo vượt biển dài nhất thế giới ra Hòn Thơm. Buổi tối, du khách có thể dạo chợ đêm Dương Đông thưởng thức hải sản nướng và ngắm hoàng hôn ở Dinh Cậu. Nước mắm, hồ tiêu và rượu sim là những đặc sản nên mua về làm quà.",
+    "coverImageUrl": "https://picsum.photos/seed/phuquoc-cover/800/600",
+    "suitableSeasons": ["dong", "xuan"],
+    "maxGuests": 20,
+    "avgPricePerPersonPerDay": 1300000,
+    "rating": 4.6,
+    "reviewCount": 254,
+    "isFeatured": true,
+    "tags": ["đảo ngọc", "biển xanh cát trắng", "lặn san hô", "nghỉ dưỡng"],
+    "distancesKm": { "hanoi": 2100, "danang": 1350, "hcm": 400 },
+    "unitPrices": {
+      "hotelPerRoomPerNight": 1100000,
+      "foodPerPersonPerDay": 450000,
+      "entertainmentPerPersonPerDay": 400000
+    },
+    "media": [
+      { "id": "phuquoc-m1", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-1/400/300", "caption": "Bãi Sao cát trắng mịn" },
+      { "id": "phuquoc-m2", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-2/400/300", "caption": "Hoàng hôn ở Dinh Cậu" },
+      { "id": "phuquoc-m3", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-3/400/300", "caption": "Cáp treo vượt biển ra Hòn Thơm" },
+      { "id": "phuquoc-m4", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-4/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-4/400/300", "caption": "Làng chài Hàm Ninh buổi sáng" },
+      { "id": "phuquoc-m5", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-5/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-5/400/300", "caption": "Bãi Khem nước trong vắt" },
+      { "id": "phuquoc-m6", "type": "video", "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-video/400/300", "caption": "Video giới thiệu Phú Quốc" },
+      { "id": "phuquoc-m7", "type": "live", "url": "https://www.youtube.com/watch?v=jfKfPfyJRdk", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-live/400/300", "caption": "Trực tiếp: Bãi Sao" }
+    ],
+    "route": [
+      { "order": 1, "mode": "máy bay", "instruction": "TP.HCM → sân bay quốc tế Phú Quốc", "distanceKm": 400, "durationMin": 60 },
+      { "order": 2, "mode": "taxi", "instruction": "Sân bay Phú Quốc → trung tâm thị trấn Dương Đông", "distanceKm": 10, "durationMin": 20 }
+    ]
+  },
+  {
+    "id": "sa-pa",
+    "name": "Sa Pa",
+    "province": "Lào Cai",
+    "description": "Sa Pa là thị trấn trong mây nằm ở độ cao 1.600 m, nơi du khách có thể chinh phục đỉnh Fansipan - nóc nhà Đông Dương - bằng cáp treo hiện đại. Mùa thu, thung lũng Mường Hoa khoác lên màu vàng óng của lúa chín trên những thửa ruộng bậc thang tuyệt đẹp. Mùa đông, Sa Pa chìm trong sương lạnh, thỉnh thoảng có băng tuyết thu hút hàng nghìn người lên săn mây. Đừng quên ghé bản Cát Cát tìm hiểu văn hóa người H'Mông và thưởng thức cá hồi, thắng cố cùng rượu táo mèo.",
+    "coverImageUrl": "https://picsum.photos/seed/sapa-cover/800/600",
+    "suitableSeasons": ["xuan", "thu", "dong"],
+    "maxGuests": 16,
+    "avgPricePerPersonPerDay": 800000,
+    "rating": 4.7,
+    "reviewCount": 198,
+    "isFeatured": false,
+    "tags": ["ruộng bậc thang", "săn mây", "nóc nhà Đông Dương"],
+    "distancesKm": { "hanoi": 320, "danang": 1080, "hcm": 2000 },
+    "unitPrices": {
+      "hotelPerRoomPerNight": 550000,
+      "foodPerPersonPerDay": 280000,
+      "entertainmentPerPersonPerDay": 250000
+    },
+    "media": [
+      { "id": "sapa-m1", "type": "photo", "url": "https://picsum.photos/seed/sapa-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-1/400/300", "caption": "Đỉnh Fansipan trên biển mây" },
+      { "id": "sapa-m2", "type": "photo", "url": "https://picsum.photos/seed/sapa-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-2/400/300", "caption": "Ruộng bậc thang thung lũng Mường Hoa mùa lúa chín" },
+      { "id": "sapa-m3", "type": "photo", "url": "https://picsum.photos/seed/sapa-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-3/400/300", "caption": "Bản Cát Cát của người H'Mông" },
+      { "id": "sapa-m4", "type": "photo", "url": "https://picsum.photos/seed/sapa-4/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-4/400/300", "caption": "Nhà thờ đá Sa Pa trong sương" },
+      { "id": "sapa-m5", "type": "photo", "url": "https://picsum.photos/seed/sapa-5/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-5/400/300", "caption": "Đèo Ô Quy Hồ hùng vĩ" },
+      { "id": "sapa-m6", "type": "video", "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4", "thumbnailUrl": "https://picsum.photos/seed/sapa-video/400/300", "caption": "Video giới thiệu Sa Pa" },
+      { "id": "sapa-m7", "type": "live", "url": "https://www.youtube.com/watch?v=jfKfPfyJRdk", "thumbnailUrl": "https://picsum.photos/seed/sapa-live/400/300", "caption": "Trực tiếp: Đỉnh Fansipan" }
+    ],
+    "route": [
+      { "order": 1, "mode": "tàu hỏa", "instruction": "Ga Hà Nội → ga Lào Cai (tàu đêm SP)", "distanceKm": 300, "durationMin": 480 },
+      { "order": 2, "mode": "xe khách", "instruction": "TP. Lào Cai → thị xã Sa Pa theo QL4D", "distanceKm": 35, "durationMin": 60 },
+      { "order": 3, "mode": "cáp treo", "instruction": "Ga cáp treo Mường Hoa → đỉnh Fansipan", "distanceKm": 7, "durationMin": 20 }
+    ]
+  },
+  {
+    "id": "hoi-an",
+    "name": "Hội An",
+    "province": "Quảng Nam",
+    "description": "Phố cổ Hội An là di sản văn hóa thế giới với những dãy nhà tường vàng, mái ngói rêu phong và đèn lồng rực rỡ mỗi đêm rằm. Du khách có thể dạo bộ qua Chùa Cầu, thả hoa đăng trên sông Hoài và may đo áo dài lấy ngay trong ngày. Cách phố cổ vài cây số là biển An Bàng và rừng dừa Bảy Mẫu với trải nghiệm ngồi thuyền thúng độc đáo. Ẩm thực Hội An nức tiếng với cao lầu, cơm gà, bánh mì Phượng và mì Quảng.",
+    "coverImageUrl": "https://picsum.photos/seed/hoian-cover/800/600",
+    "suitableSeasons": ["xuan", "ha"],
+    "maxGuests": 25,
+    "avgPricePerPersonPerDay": 900000,
+    "rating": 4.9,
+    "reviewCount": 276,
+    "isFeatured": true,
+    "tags": ["phố cổ", "đèn lồng", "di sản văn hóa", "ẩm thực"],
+    "distancesKm": { "hanoi": 800, "danang": 30, "hcm": 940 },
+    "unitPrices": {
+      "hotelPerRoomPerNight": 700000,
+      "foodPerPersonPerDay": 350000,
+      "entertainmentPerPersonPerDay": 250000
+    },
+    "media": [
+      { "id": "hoian-m1", "type": "photo", "url": "https://picsum.photos/seed/hoian-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-1/400/300", "caption": "Chùa Cầu biểu tượng Hội An" },
+      { "id": "hoian-m2", "type": "photo", "url": "https://picsum.photos/seed/hoian-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-2/400/300", "caption": "Phố cổ rực rỡ đèn lồng đêm rằm" },
+      { "id": "hoian-m3", "type": "photo", "url": "https://picsum.photos/seed/hoian-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-3/400/300", "caption": "Thả hoa đăng trên sông Hoài" },
+      { "id": "hoian-m4", "type": "photo", "url": "https://picsum.photos/seed/hoian-4/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-4/400/300", "caption": "Thuyền thúng rừng dừa Bảy Mẫu" },
+      { "id": "hoian-m5", "type": "photo", "url": "https://picsum.photos/seed/hoian-5/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-5/400/300", "caption": "Biển An Bàng buổi sớm" },
+      { "id": "hoian-m6", "type": "video", "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4", "thumbnailUrl": "https://picsum.photos/seed/hoian-video/400/300", "caption": "Video giới thiệu Hội An" },
+      { "id": "hoian-m7", "type": "live", "url": "https://www.youtube.com/watch?v=jfKfPfyJRdk", "thumbnailUrl": "https://picsum.photos/seed/hoian-live/400/300", "caption": "Trực tiếp: Chùa Cầu" }
+    ],
+    "route": [
+      { "order": 1, "mode": "máy bay", "instruction": "Hà Nội → sân bay quốc tế Đà Nẵng", "distanceKm": 770, "durationMin": 80 },
+      { "order": 2, "mode": "taxi", "instruction": "Sân bay Đà Nẵng → phố cổ Hội An theo đường ven biển Võ Nguyên Giáp", "distanceKm": 30, "durationMin": 50 }
+    ]
+  },
+  {
+    "id": "da-nang",
+    "name": "Đà Nẵng",
+    "province": "Đà Nẵng",
+    "description": "Đà Nẵng là thành phố đáng sống bậc nhất Việt Nam với bãi biển Mỹ Khê từng được bình chọn đẹp nhất hành tinh. Du khách có thể lên Bà Nà Hills check-in Cầu Vàng nổi tiếng thế giới, khám phá Ngũ Hành Sơn hay ngắm Cầu Rồng phun lửa mỗi cuối tuần. Bán đảo Sơn Trà với chùa Linh Ứng và những cung đường ven biển là điểm đến lý tưởng cho người mê xe máy. Hải sản tươi, mì Quảng và bánh tráng cuốn thịt heo là những món nhất định phải thử.",
+    "coverImageUrl": "https://picsum.photos/seed/danang-cover/800/600",
+    "suitableSeasons": ["xuan", "ha"],
+    "maxGuests": 30,
+    "avgPricePerPersonPerDay": 950000,
+    "rating": 4.6,
+    "reviewCount": 231,
+    "isFeatured": false,
+    "tags": ["biển Mỹ Khê", "Cầu Vàng", "thành phố đáng sống"],
+    "distancesKm": { "hanoi": 770, "danang": 0, "hcm": 960 },
+    "unitPrices": {
+      "hotelPerRoomPerNight": 800000,
+      "foodPerPersonPerDay": 350000,
+      "entertainmentPerPersonPerDay": 300000
+    },
+    "media": [
+      { "id": "danang-m1", "type": "photo", "url": "https://picsum.photos/seed/danang-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-1/400/300", "caption": "Cầu Rồng phun lửa đêm cuối tuần" },
+      { "id": "danang-m2", "type": "photo", "url": "https://picsum.photos/seed/danang-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-2/400/300", "caption": "Cầu Vàng trên đỉnh Bà Nà Hills" },
+      { "id": "danang-m3", "type": "photo", "url": "https://picsum.photos/seed/danang-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-3/400/300", "caption": "Biển Mỹ Khê sáng sớm" },
+      { "id": "danang-m4", "type": "photo", "url": "https://picsum.photos/seed/danang-4/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-4/400/300", "caption": "Bán đảo Sơn Trà nhìn từ trên cao" },
+      { "id": "danang-m5", "type": "photo", "url": "https://picsum.photos/seed/danang-5/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-5/400/300", "caption": "Danh thắng Ngũ Hành Sơn" },
+      { "id": "danang-m6", "type": "video", "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4", "thumbnailUrl": "https://picsum.photos/seed/danang-video/400/300", "caption": "Video giới thiệu Đà Nẵng" }
+    ],
+    "route": [
+      { "order": 1, "mode": "máy bay", "instruction": "Hà Nội → sân bay quốc tế Đà Nẵng", "distanceKm": 770, "durationMin": 80 },
+      { "order": 2, "mode": "taxi", "instruction": "Sân bay Đà Nẵng → trung tâm thành phố", "distanceKm": 5, "durationMin": 15 },
+      { "order": 3, "mode": "xe máy", "instruction": "Trung tâm → bán đảo Sơn Trà theo đường ven biển Hoàng Sa", "distanceKm": 15, "durationMin": 40 }
+    ]
+  },
+  {
+    "id": "nha-trang",
+    "name": "Nha Trang",
+    "province": "Khánh Hòa",
+    "description": "Nha Trang sở hữu một trong những vịnh biển đẹp nhất thế giới với dải cát vàng dài 7 km chạy dọc đường Trần Phú. Du khách có thể đi tàu ra Hòn Mun lặn ngắm san hô, vui chơi cả ngày ở VinWonders trên đảo Hòn Tre hay tắm bùn khoáng thư giãn. Tháp Bà Ponagar và Viện Hải dương học là hai điểm tham quan văn hóa nổi bật của thành phố biển. Buổi tối, hãy thưởng thức nem nướng Ninh Hòa, bún chả cá và hải sản tươi tại các quán ven biển.",
+    "coverImageUrl": "https://picsum.photos/seed/nhatrang-cover/800/600",
+    "suitableSeasons": ["xuan", "ha"],
+    "maxGuests": 28,
+    "avgPricePerPersonPerDay": 900000,
+    "rating": 4.4,
+    "reviewCount": 187,
+    "isFeatured": false,
+    "tags": ["vịnh biển đẹp", "lặn san hô", "tắm bùn khoáng"],
+    "distancesKm": { "hanoi": 1290, "danang": 530, "hcm": 430 },
+    "unitPrices": {
+      "hotelPerRoomPerNight": 750000,
+      "foodPerPersonPerDay": 350000,
+      "entertainmentPerPersonPerDay": 300000
+    },
+    "media": [
+      { "id": "nhatrang-m1", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-1/400/300", "caption": "Bãi biển Trần Phú cát vàng" },
+      { "id": "nhatrang-m2", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-2/400/300", "caption": "Tháp Bà Ponagar cổ kính" },
+      { "id": "nhatrang-m3", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-3/400/300", "caption": "Lặn ngắm san hô ở Hòn Mun" },
+      { "id": "nhatrang-m4", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-4/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-4/400/300", "caption": "Cáp treo vượt biển sang đảo Hòn Tre" },
+      { "id": "nhatrang-m5", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-5/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-5/400/300", "caption": "Viện Hải dương học Nha Trang" },
+      { "id": "nhatrang-m6", "type": "video", "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-video/400/300", "caption": "Video giới thiệu Nha Trang" }
+    ],
+    "route": [
+      { "order": 1, "mode": "tàu hỏa", "instruction": "Ga Sài Gòn → ga Nha Trang (tàu SE đêm)", "distanceKm": 430, "durationMin": 480 },
+      { "order": 2, "mode": "taxi", "instruction": "Ga Nha Trang → khách sạn khu vực đường Trần Phú", "distanceKm": 3, "durationMin": 10 },
+      { "order": 3, "mode": "tàu cao tốc", "instruction": "Bến tàu Cầu Đá → đảo Hòn Mun lặn ngắm san hô", "distanceKm": 12, "durationMin": 40 }
+    ]
+  },
+  {
+    "id": "hue",
+    "name": "Huế",
+    "province": "Thừa Thiên Huế",
+    "description": "Cố đô Huế mang vẻ đẹp trầm mặc với quần thể di tích triều Nguyễn được UNESCO công nhận là di sản văn hóa thế giới. Du khách có thể tham quan Đại Nội, chùa Thiên Mụ, các lăng tẩm vua Tự Đức, Khải Định và nghe ca Huế trên sông Hương về đêm. Mùa xuân và mùa thu thời tiết dịu mát, rất thích hợp để dạo bước qua cầu Trường Tiền ngắm thành phố. Ẩm thực cung đình và dân dã nơi đây làm say lòng du khách với bún bò Huế, cơm hến, bánh bèo và chè cung đình.",
+    "coverImageUrl": "https://picsum.photos/seed/hue-cover/800/600",
+    "suitableSeasons": ["xuan", "thu"],
+    "maxGuests": 20,
+    "avgPricePerPersonPerDay": 700000,
+    "rating": 4.5,
+    "reviewCount": 142,
+    "isFeatured": false,
+    "tags": ["cố đô", "di sản văn hóa", "ẩm thực cung đình"],
+    "distancesKm": { "hanoi": 660, "danang": 100, "hcm": 1050 },
+    "unitPrices": {
+      "hotelPerRoomPerNight": 500000,
+      "foodPerPersonPerDay": 280000,
+      "entertainmentPerPersonPerDay": 200000
+    },
+    "media": [
+      { "id": "hue-m1", "type": "photo", "url": "https://picsum.photos/seed/hue-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-1/400/300", "caption": "Ngọ Môn - cổng chính Đại Nội" },
+      { "id": "hue-m2", "type": "photo", "url": "https://picsum.photos/seed/hue-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-2/400/300", "caption": "Chùa Thiên Mụ bên sông Hương" },
+      { "id": "hue-m3", "type": "photo", "url": "https://picsum.photos/seed/hue-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-3/400/300", "caption": "Lăng Khải Định tinh xảo" },
+      { "id": "hue-m4", "type": "photo", "url": "https://picsum.photos/seed/hue-4/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-4/400/300", "caption": "Cầu Trường Tiền về đêm" },
+      { "id": "hue-m5", "type": "photo", "url": "https://picsum.photos/seed/hue-5/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-5/400/300", "caption": "Thuyền rồng trên sông Hương" },
+      { "id": "hue-m6", "type": "video", "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4", "thumbnailUrl": "https://picsum.photos/seed/hue-video/400/300", "caption": "Video giới thiệu Huế" }
+    ],
+    "route": [
+      { "order": 1, "mode": "tàu hỏa", "instruction": "Ga Hà Nội → ga Huế (tàu SE qua đèo ngang)", "distanceKm": 660, "durationMin": 780 },
+      { "order": 2, "mode": "taxi", "instruction": "Ga Huế → khu vực Đại Nội và phố đi bộ Lê Lợi", "distanceKm": 3, "durationMin": 10 }
+    ]
+  },
+  {
+    "id": "ninh-binh",
+    "name": "Ninh Bình",
+    "province": "Ninh Bình",
+    "description": "Ninh Bình được ví như vịnh Hạ Long trên cạn với quần thể danh thắng Tràng An - di sản kép đầu tiên của Đông Nam Á. Du khách ngồi thuyền nan luồn qua các hang động xuyên núi, ngắm núi đá vôi soi bóng xuống dòng sông xanh ngắt. Mùa hè, cánh đồng lúa chín vàng ở Tam Cốc đẹp như tranh vẽ, còn từ đỉnh Hang Múa có thể phóng tầm mắt bao trọn cả vùng. Đặc sản thịt dê núi và cơm cháy là niềm tự hào ẩm thực của vùng đất cố đô Hoa Lư.",
+    "coverImageUrl": "https://picsum.photos/seed/ninhbinh-cover/800/600",
+    "suitableSeasons": ["xuan", "ha"],
+    "maxGuests": 18,
+    "avgPricePerPersonPerDay": 600000,
+    "rating": 4.6,
+    "reviewCount": 164,
+    "isFeatured": false,
+    "tags": ["vịnh Hạ Long trên cạn", "di sản kép", "thuyền nan"],
+    "distancesKm": { "hanoi": 95, "danang": 670, "hcm": 1620 },
+    "unitPrices": {
+      "hotelPerRoomPerNight": 450000,
+      "foodPerPersonPerDay": 250000,
+      "entertainmentPerPersonPerDay": 150000
+    },
+    "media": [
+      { "id": "ninhbinh-m1", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-1/400/300", "caption": "Thuyền nan trên sông Tràng An" },
+      { "id": "ninhbinh-m2", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-2/400/300", "caption": "Tam Cốc mùa lúa chín" },
+      { "id": "ninhbinh-m3", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-3/400/300", "caption": "Toàn cảnh từ đỉnh Hang Múa" },
+      { "id": "ninhbinh-m4", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-4/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-4/400/300", "caption": "Chùa Bái Đính uy nghiêm" },
+      { "id": "ninhbinh-m5", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-5/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-5/400/300", "caption": "Cố đô Hoa Lư nghìn năm" },
+      { "id": "ninhbinh-m6", "type": "video", "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-video/400/300", "caption": "Video giới thiệu Ninh Bình" }
+    ],
+    "route": [
+      { "order": 1, "mode": "xe khách", "instruction": "Hà Nội → TP. Ninh Bình theo cao tốc Pháp Vân - Cầu Giẽ", "distanceKm": 95, "durationMin": 110 },
+      { "order": 2, "mode": "taxi", "instruction": "TP. Ninh Bình → bến thuyền Tràng An", "distanceKm": 7, "durationMin": 15 }
+    ]
+  },
+  {
+    "id": "mui-ne",
+    "name": "Mũi Né",
+    "province": "Bình Thuận",
+    "description": "Mũi Né là thiên đường nắng gió với những đồi cát bay đổi màu kỳ ảo theo từng giờ trong ngày. Du khách có thể trượt cát ở Đồi Hồng, đi xe Jeep khám phá Bàu Trắng lúc bình minh hay lội suối Tiên giữa hai vách cát đỏ độc đáo. Nơi đây cũng là điểm chơi lướt ván diều nổi tiếng châu Á nhờ gió biển ổn định từ tháng 11 đến tháng 4. Làng chài Mũi Né buổi sớm tấp nập thuyền thúng và hải sản tươi rói vừa cập bờ.",
+    "coverImageUrl": "https://picsum.photos/seed/muine-cover/800/600",
+    "suitableSeasons": ["dong", "xuan"],
+    "maxGuests": 15,
+    "avgPricePerPersonPerDay": 750000,
+    "rating": 4.2,
+    "reviewCount": 96,
+    "isFeatured": false,
+    "tags": ["đồi cát bay", "lướt ván diều", "làng chài"],
+    "distancesKm": { "hanoi": 1520, "danang": 760, "hcm": 220 },
+    "unitPrices": {
+      "hotelPerRoomPerNight": 650000,
+      "foodPerPersonPerDay": 300000,
+      "entertainmentPerPersonPerDay": 220000
+    },
+    "media": [
+      { "id": "muine-m1", "type": "photo", "url": "https://picsum.photos/seed/muine-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-1/400/300", "caption": "Đồi cát bay lúc hoàng hôn" },
+      { "id": "muine-m2", "type": "photo", "url": "https://picsum.photos/seed/muine-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-2/400/300", "caption": "Bàu Trắng - tiểu sa mạc Sahara" },
+      { "id": "muine-m3", "type": "photo", "url": "https://picsum.photos/seed/muine-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-3/400/300", "caption": "Suối Tiên giữa vách cát đỏ" },
+      { "id": "muine-m4", "type": "photo", "url": "https://picsum.photos/seed/muine-4/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-4/400/300", "caption": "Làng chài Mũi Né buổi sớm" },
+      { "id": "muine-m5", "type": "photo", "url": "https://picsum.photos/seed/muine-5/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-5/400/300", "caption": "Lướt ván diều ở Hòn Rơm" },
+      { "id": "muine-m6", "type": "video", "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4", "thumbnailUrl": "https://picsum.photos/seed/muine-video/400/300", "caption": "Video giới thiệu Mũi Né" }
+    ],
+    "route": [
+      { "order": 1, "mode": "tàu hỏa", "instruction": "Ga Sài Gòn → ga Phan Thiết (tàu SPT)", "distanceKm": 185, "durationMin": 240 },
+      { "order": 2, "mode": "taxi", "instruction": "Ga Phan Thiết → khu resort ven biển Mũi Né", "distanceKm": 22, "durationMin": 35 }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "coinsPerReview": 10,
+  "signupBonus": 50,
+  "transportRates": {
+    "bus": { "perPersonPerKm": 700 },
+    "train": { "perPersonPerKm": 900 },
+    "plane": { "basePerPerson": 1200000, "minDistanceKm": 500 },
+    "selfDrive": { "perVehicleKm": 4500, "vehicleCapacity": 5 }
+  }
+}

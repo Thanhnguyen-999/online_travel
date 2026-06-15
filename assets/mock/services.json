@@ -1,0 +1,1003 @@
+[
+  {
+    "id": "dalat-s1",
+    "destinationId": "da-lat",
+    "type": "hotel",
+    "name": "Khách sạn Dalat Palace Heritage",
+    "description": "Khách sạn 5 sao cổ kính từ năm 1922 nhìn ra hồ Xuân Hương. Kiến trúc Pháp sang trọng cùng khu vườn rộng và lò sưởi trong phòng.",
+    "address": "2 Trần Phú, Phường 3, Đà Lạt",
+    "phone": "0263 382 5444",
+    "priceMin": 1800000,
+    "priceMax": 4500000,
+    "priceUnit": "đêm",
+    "rating": 4.7,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Bữa sáng", "Lò sưởi", "Sân vườn", "Nhà hàng"],
+    "media": [
+      { "id": "dalat-s1-m1", "type": "photo", "url": "https://picsum.photos/seed/dalat-s1-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-s1-1/400/300", "caption": "Mặt tiền khách sạn kiến trúc Pháp" },
+      { "id": "dalat-s1-m2", "type": "photo", "url": "https://picsum.photos/seed/dalat-s1-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-s1-2/400/300", "caption": "Phòng Suite nhìn ra hồ Xuân Hương" },
+      { "id": "dalat-s1-m3", "type": "photo", "url": "https://picsum.photos/seed/dalat-s1-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-s1-3/400/300", "caption": "Khu vườn buổi sáng" }
+    ]
+  },
+  {
+    "id": "dalat-s2",
+    "destinationId": "da-lat",
+    "type": "hotel",
+    "name": "Ana Mandara Villas Dalat",
+    "description": "Khu nghỉ dưỡng gồm 17 biệt thự Pháp cổ trên đồi thông yên tĩnh. Không gian hoài niệm với nội thất gỗ ấm cúng, thích hợp cho gia đình.",
+    "address": "Lê Lai, Phường 5, Đà Lạt",
+    "phone": "0263 355 5888",
+    "priceMin": 1500000,
+    "priceMax": 3200000,
+    "priceUnit": "đêm",
+    "rating": 4.6,
+    "maxGuests": 6,
+    "amenities": ["Wifi miễn phí", "Bữa sáng", "Hồ bơi nước nóng", "Spa"],
+    "media": [
+      { "id": "dalat-s2-m1", "type": "photo", "url": "https://picsum.photos/seed/dalat-s2-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-s2-1/400/300", "caption": "Biệt thự Pháp cổ trên đồi thông" },
+      { "id": "dalat-s2-m2", "type": "photo", "url": "https://picsum.photos/seed/dalat-s2-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-s2-2/400/300", "caption": "Phòng ngủ nội thất gỗ" }
+    ]
+  },
+  {
+    "id": "dalat-s3",
+    "destinationId": "da-lat",
+    "type": "restaurant",
+    "name": "Lẩu gà lá é Tao Ngộ",
+    "description": "Quán lẩu gà lá é nổi tiếng nhất Đà Lạt, lúc nào cũng đông khách. Nước lẩu thơm vị lá é đặc trưng, gà ta dai ngọt ăn kèm măng tươi.",
+    "address": "5 Đường 3 Tháng 4, Phường 3, Đà Lạt",
+    "phone": "0263 352 0331",
+    "priceMin": 80000,
+    "priceMax": 250000,
+    "priceUnit": "suất",
+    "rating": 4.5,
+    "amenities": ["Chỗ đậu xe", "Phục vụ nhóm đông", "Mở cửa đến 22h"],
+    "media": [
+      { "id": "dalat-s3-m1", "type": "photo", "url": "https://picsum.photos/seed/dalat-s3-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-s3-1/400/300", "caption": "Nồi lẩu gà lá é nghi ngút khói" },
+      { "id": "dalat-s3-m2", "type": "photo", "url": "https://picsum.photos/seed/dalat-s3-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-s3-2/400/300", "caption": "Không gian quán giờ cao điểm" }
+    ]
+  },
+  {
+    "id": "dalat-s4",
+    "destinationId": "da-lat",
+    "type": "attraction",
+    "name": "Thung lũng Tình Yêu",
+    "description": "Khu du lịch lãng mạn với vườn hoa rực rỡ, hồ Đa Thiện và rừng thông xanh mát. Có nhiều hoạt động như đạp vịt, xe đạp đôi và chụp ảnh cưới.",
+    "address": "3-5-7 Mai Anh Đào, Phường 8, Đà Lạt",
+    "phone": "0263 382 1448",
+    "priceMin": 100000,
+    "priceMax": 250000,
+    "priceUnit": "vé",
+    "rating": 4.3,
+    "amenities": ["Bãi đậu xe", "Xe điện nội khu", "Khu chụp ảnh"],
+    "media": [
+      { "id": "dalat-s4-m1", "type": "photo", "url": "https://picsum.photos/seed/dalat-s4-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-s4-1/400/300", "caption": "Vườn hoa mùa xuân" },
+      { "id": "dalat-s4-m2", "type": "photo", "url": "https://picsum.photos/seed/dalat-s4-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-s4-2/400/300", "caption": "Hồ Đa Thiện nhìn từ đồi Vọng Cảnh" }
+    ]
+  },
+  {
+    "id": "dalat-s5",
+    "destinationId": "da-lat",
+    "type": "attraction",
+    "name": "Cáp treo Đà Lạt - Thiền viện Trúc Lâm",
+    "description": "Tuyến cáp treo dài 2,3 km từ đồi Robin xuống Thiền viện Trúc Lâm. Ngắm toàn cảnh rừng thông và hồ Tuyền Lâm từ trên cao.",
+    "address": "Đồi Robin, Phường 3, Đà Lạt",
+    "priceMin": 120000,
+    "priceMax": 180000,
+    "priceUnit": "vé",
+    "rating": 4.4,
+    "amenities": ["Bãi đậu xe", "Quầy lưu niệm"],
+    "media": [
+      { "id": "dalat-s5-m1", "type": "photo", "url": "https://picsum.photos/seed/dalat-s5-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-s5-1/400/300", "caption": "Cabin cáp treo trên rừng thông" },
+      { "id": "dalat-s5-m2", "type": "photo", "url": "https://picsum.photos/seed/dalat-s5-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-s5-2/400/300", "caption": "Hồ Tuyền Lâm nhìn từ cáp treo" }
+    ]
+  },
+  {
+    "id": "dalat-s6",
+    "destinationId": "da-lat",
+    "type": "transport",
+    "name": "Xe giường nằm Thành Bưởi TP.HCM - Đà Lạt",
+    "description": "Hãng xe uy tín chạy tuyến TP.HCM - Đà Lạt với xe giường nằm đời mới, khởi hành mỗi giờ. Có trung chuyển tận nơi trong trung tâm Đà Lạt.",
+    "address": "5 Lữ Gia, Phường 9, Đà Lạt",
+    "phone": "1900 6079",
+    "priceMin": 250000,
+    "priceMax": 350000,
+    "priceUnit": "chuyến",
+    "rating": 4.2,
+    "amenities": ["Wifi trên xe", "Nước uống miễn phí", "Trung chuyển tận nơi"],
+    "media": [
+      { "id": "dalat-s6-m1", "type": "photo", "url": "https://picsum.photos/seed/dalat-s6-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-s6-1/400/300", "caption": "Xe giường nằm đời mới" },
+      { "id": "dalat-s6-m2", "type": "photo", "url": "https://picsum.photos/seed/dalat-s6-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/dalat-s6-2/400/300", "caption": "Khoang giường nằm rộng rãi" }
+    ]
+  },
+  {
+    "id": "halong-s1",
+    "destinationId": "vinh-ha-long",
+    "type": "hotel",
+    "name": "Wyndham Legend Hạ Long",
+    "description": "Khách sạn 5 sao bên bờ vịnh với tầm nhìn toàn cảnh biển từ phòng. Hồ bơi ngoài trời và nhà hàng buffet hải sản được đánh giá cao.",
+    "address": "12 Hạ Long, Bãi Cháy, TP. Hạ Long",
+    "phone": "0203 363 6555",
+    "priceMin": 1400000,
+    "priceMax": 3500000,
+    "priceUnit": "đêm",
+    "rating": 4.6,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Hồ bơi", "Bữa sáng", "Phòng gym", "View vịnh"],
+    "media": [
+      { "id": "halong-s1-m1", "type": "photo", "url": "https://picsum.photos/seed/halong-s1-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-s1-1/400/300", "caption": "Toàn cảnh khách sạn bên vịnh" },
+      { "id": "halong-s1-m2", "type": "photo", "url": "https://picsum.photos/seed/halong-s1-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-s1-2/400/300", "caption": "Phòng Deluxe hướng vịnh" },
+      { "id": "halong-s1-m3", "type": "photo", "url": "https://picsum.photos/seed/halong-s1-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-s1-3/400/300", "caption": "Hồ bơi ngoài trời" }
+    ]
+  },
+  {
+    "id": "halong-s2",
+    "destinationId": "vinh-ha-long",
+    "type": "hotel",
+    "name": "Mường Thanh Luxury Quảng Ninh",
+    "description": "Tòa khách sạn 34 tầng ngay trung tâm Bãi Cháy, cách bãi tắm chỉ vài phút đi bộ. Phòng rộng, giá hợp lý cho nhóm gia đình.",
+    "address": "Khu 2, Hạ Long, Bãi Cháy, TP. Hạ Long",
+    "phone": "0203 364 6618",
+    "priceMin": 900000,
+    "priceMax": 2200000,
+    "priceUnit": "đêm",
+    "rating": 4.3,
+    "maxGuests": 5,
+    "amenities": ["Wifi miễn phí", "Hồ bơi", "Bữa sáng", "Bãi đậu xe"],
+    "media": [
+      { "id": "halong-s2-m1", "type": "photo", "url": "https://picsum.photos/seed/halong-s2-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-s2-1/400/300", "caption": "Khách sạn nhìn từ bãi biển Bãi Cháy" },
+      { "id": "halong-s2-m2", "type": "photo", "url": "https://picsum.photos/seed/halong-s2-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-s2-2/400/300", "caption": "Phòng gia đình tầng cao" }
+    ]
+  },
+  {
+    "id": "halong-s3",
+    "destinationId": "vinh-ha-long",
+    "type": "restaurant",
+    "name": "Nhà hàng Cua Vàng",
+    "description": "Nhà hàng hải sản nổi tiếng Hạ Long với cua, ghẹ, tu hài tươi sống chọn trực tiếp tại bể. Chả mực giã tay là món nhất định phải gọi.",
+    "address": "Lô 28, Phan Chu Trinh, Bãi Cháy, TP. Hạ Long",
+    "phone": "0203 384 6789",
+    "priceMin": 150000,
+    "priceMax": 600000,
+    "priceUnit": "suất",
+    "rating": 4.4,
+    "amenities": ["Chỗ đậu xe", "Phòng riêng", "Hải sản bể sống"],
+    "media": [
+      { "id": "halong-s3-m1", "type": "photo", "url": "https://picsum.photos/seed/halong-s3-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-s3-1/400/300", "caption": "Cua biển hấp bia" },
+      { "id": "halong-s3-m2", "type": "photo", "url": "https://picsum.photos/seed/halong-s3-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-s3-2/400/300", "caption": "Chả mực giã tay Hạ Long" }
+    ]
+  },
+  {
+    "id": "halong-s4",
+    "destinationId": "vinh-ha-long",
+    "type": "attraction",
+    "name": "Sun World Hạ Long",
+    "description": "Tổ hợp vui chơi giải trí với cáp treo Nữ Hoàng băng qua vịnh Cửa Lục và vòng quay Mặt Trời trên đỉnh Ba Đèo. Công viên nước rộng lớn phù hợp cho cả gia đình.",
+    "address": "9 Hạ Long, Bãi Cháy, TP. Hạ Long",
+    "phone": "0203 361 6838",
+    "priceMin": 200000,
+    "priceMax": 600000,
+    "priceUnit": "vé",
+    "rating": 4.5,
+    "amenities": ["Bãi đậu xe", "Khu ẩm thực", "Tủ gửi đồ"],
+    "media": [
+      { "id": "halong-s4-m1", "type": "photo", "url": "https://picsum.photos/seed/halong-s4-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-s4-1/400/300", "caption": "Cáp treo Nữ Hoàng vượt vịnh Cửa Lục" },
+      { "id": "halong-s4-m2", "type": "photo", "url": "https://picsum.photos/seed/halong-s4-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-s4-2/400/300", "caption": "Vòng quay Mặt Trời về đêm" },
+      { "id": "halong-s4-m3", "type": "photo", "url": "https://picsum.photos/seed/halong-s4-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-s4-3/400/300", "caption": "Công viên nước Typhoon" }
+    ]
+  },
+  {
+    "id": "halong-s5",
+    "destinationId": "vinh-ha-long",
+    "type": "attraction",
+    "name": "Du thuyền ngủ đêm Paradise Sails",
+    "description": "Du thuyền boutique 2 ngày 1 đêm khám phá hang Sửng Sốt, đảo Ti Tốp và chèo kayak ở hang Luồn. Bao gồm các bữa ăn hải sản và lớp học nấu ăn trên tàu.",
+    "address": "Cảng Tuần Châu, TP. Hạ Long",
+    "phone": "0203 384 2368",
+    "priceMin": 2500000,
+    "priceMax": 5500000,
+    "priceUnit": "vé",
+    "rating": 4.8,
+    "amenities": ["Cabin riêng", "Các bữa ăn trên tàu", "Kayak miễn phí", "Đón trả Hà Nội"],
+    "media": [
+      { "id": "halong-s5-m1", "type": "photo", "url": "https://picsum.photos/seed/halong-s5-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-s5-1/400/300", "caption": "Du thuyền neo giữa vịnh lúc hoàng hôn" },
+      { "id": "halong-s5-m2", "type": "photo", "url": "https://picsum.photos/seed/halong-s5-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-s5-2/400/300", "caption": "Cabin hướng biển trên tàu" }
+    ]
+  },
+  {
+    "id": "halong-s6",
+    "destinationId": "vinh-ha-long",
+    "type": "transport",
+    "name": "Xe limousine Phúc Xuyên Hà Nội - Hạ Long",
+    "description": "Xe limousine 9 chỗ ghế massage chạy cao tốc, đón trả tại phố cổ Hà Nội và Bãi Cháy. Khởi hành mỗi 30 phút từ 5h đến 20h.",
+    "address": "Bến xe Bãi Cháy, TP. Hạ Long",
+    "priceMin": 200000,
+    "priceMax": 280000,
+    "priceUnit": "chuyến",
+    "rating": 4.3,
+    "amenities": ["Ghế massage", "Wifi trên xe", "Nước uống miễn phí"],
+    "media": [
+      { "id": "halong-s6-m1", "type": "photo", "url": "https://picsum.photos/seed/halong-s6-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-s6-1/400/300", "caption": "Xe limousine 9 chỗ" },
+      { "id": "halong-s6-m2", "type": "photo", "url": "https://picsum.photos/seed/halong-s6-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/halong-s6-2/400/300", "caption": "Nội thất ghế massage" }
+    ]
+  },
+  {
+    "id": "phuquoc-s1",
+    "destinationId": "phu-quoc",
+    "type": "hotel",
+    "name": "Salinda Resort Phu Quoc Island",
+    "description": "Resort 5 sao sang trọng bên bãi Trường với kiến trúc kết hợp hiện đại và bản địa. Hoàng hôn nhìn từ hồ bơi vô cực là điểm nhấn khó quên.",
+    "address": "Cửa Lấp, Dương Tơ, Phú Quốc",
+    "phone": "0297 399 0011",
+    "priceMin": 2500000,
+    "priceMax": 6000000,
+    "priceUnit": "đêm",
+    "rating": 4.8,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Hồ bơi vô cực", "Bãi biển riêng", "Spa", "Bữa sáng"],
+    "media": [
+      { "id": "phuquoc-s1-m1", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-s1-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-s1-1/400/300", "caption": "Hồ bơi vô cực hướng biển" },
+      { "id": "phuquoc-s1-m2", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-s1-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-s1-2/400/300", "caption": "Villa sân vườn nhiệt đới" },
+      { "id": "phuquoc-s1-m3", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-s1-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-s1-3/400/300", "caption": "Hoàng hôn từ nhà hàng resort" }
+    ]
+  },
+  {
+    "id": "phuquoc-s2",
+    "destinationId": "phu-quoc",
+    "type": "hotel",
+    "name": "Khách sạn Hương Biển Phú Quốc",
+    "description": "Khách sạn 3 sao ngay trung tâm Dương Đông, đi bộ ra chợ đêm và Dinh Cậu. Lựa chọn tiết kiệm với phòng sạch sẽ và nhân viên thân thiện.",
+    "address": "1 Võ Thị Sáu, Dương Đông, Phú Quốc",
+    "phone": "0297 384 6113",
+    "priceMin": 700000,
+    "priceMax": 1500000,
+    "priceUnit": "đêm",
+    "rating": 4.1,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Bữa sáng", "Gần chợ đêm"],
+    "media": [
+      { "id": "phuquoc-s2-m1", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-s2-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-s2-1/400/300", "caption": "Khách sạn nhìn từ bờ biển Dương Đông" },
+      { "id": "phuquoc-s2-m2", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-s2-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-s2-2/400/300", "caption": "Phòng đôi hướng biển" }
+    ]
+  },
+  {
+    "id": "phuquoc-s3",
+    "destinationId": "phu-quoc",
+    "type": "restaurant",
+    "name": "Nhà hàng Xin Chào",
+    "description": "Nhà hàng hải sản view biển ngay trung tâm Dương Đông, nổi tiếng với gỏi cá trích và ghẹ Hàm Ninh. Phục vụ nhanh, có thực đơn tiếng Anh cho khách quốc tế.",
+    "address": "66 Trần Hưng Đạo, Dương Đông, Phú Quốc",
+    "phone": "0297 399 9555",
+    "priceMin": 120000,
+    "priceMax": 500000,
+    "priceUnit": "suất",
+    "rating": 4.5,
+    "amenities": ["View biển", "Chỗ đậu xe", "Thực đơn song ngữ"],
+    "media": [
+      { "id": "phuquoc-s3-m1", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-s3-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-s3-1/400/300", "caption": "Gỏi cá trích đặc sản Phú Quốc" },
+      { "id": "phuquoc-s3-m2", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-s3-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-s3-2/400/300", "caption": "Bàn ăn hướng hoàng hôn" }
+    ]
+  },
+  {
+    "id": "phuquoc-s4",
+    "destinationId": "phu-quoc",
+    "type": "attraction",
+    "name": "Cáp treo Hòn Thơm - Sun World",
+    "description": "Tuyến cáp treo vượt biển dài nhất thế giới gần 8 km nối An Thới với đảo Hòn Thơm. Vé bao gồm công viên nước Aquatopia và bãi tắm trên đảo.",
+    "address": "Ga An Thới, phường An Thới, Phú Quốc",
+    "phone": "0297 357 7888",
+    "priceMin": 500000,
+    "priceMax": 900000,
+    "priceUnit": "vé",
+    "rating": 4.7,
+    "amenities": ["Công viên nước", "Xe buýt trung chuyển", "Khu ẩm thực"],
+    "media": [
+      { "id": "phuquoc-s4-m1", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-s4-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-s4-1/400/300", "caption": "Cáp treo vượt biển nhìn xuống quần đảo An Thới" },
+      { "id": "phuquoc-s4-m2", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-s4-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-s4-2/400/300", "caption": "Công viên nước Aquatopia" },
+      { "id": "phuquoc-s4-m3", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-s4-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-s4-3/400/300", "caption": "Bãi tắm đảo Hòn Thơm" }
+    ]
+  },
+  {
+    "id": "phuquoc-s5",
+    "destinationId": "phu-quoc",
+    "type": "attraction",
+    "name": "Grand World Phú Quốc",
+    "description": "Thành phố không ngủ với kênh đào kiểu Venice, show diễn Tinh hoa Việt Nam và phố mua sắm sầm uất. Mở cửa miễn phí, chỉ thu phí một số show và trò chơi.",
+    "address": "Khu Bãi Dài, Gành Dầu, Phú Quốc",
+    "priceMin": 0,
+    "priceMax": 300000,
+    "priceUnit": "vé",
+    "rating": 4.4,
+    "amenities": ["Bãi đậu xe", "Show diễn về đêm", "Phố mua sắm"],
+    "media": [
+      { "id": "phuquoc-s5-m1", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-s5-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-s5-1/400/300", "caption": "Kênh đào kiểu Venice về đêm" },
+      { "id": "phuquoc-s5-m2", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-s5-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-s5-2/400/300", "caption": "Show Tinh hoa Việt Nam" }
+    ]
+  },
+  {
+    "id": "phuquoc-s6",
+    "destinationId": "phu-quoc",
+    "type": "transport",
+    "name": "Taxi Mai Linh Phú Quốc",
+    "description": "Hãng taxi phủ khắp đảo, đón tại sân bay và các resort 24/7. Giá niêm yết theo đồng hồ, có thể đặt xe qua tổng đài hoặc ứng dụng.",
+    "address": "Sân bay quốc tế Phú Quốc, Dương Tơ, Phú Quốc",
+    "phone": "0297 397 9797",
+    "priceMin": 150000,
+    "priceMax": 500000,
+    "priceUnit": "chuyến",
+    "rating": 4.0,
+    "amenities": ["Hoạt động 24/7", "Đặt qua ứng dụng"],
+    "media": [
+      { "id": "phuquoc-s6-m1", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-s6-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-s6-1/400/300", "caption": "Taxi đón khách tại sân bay Phú Quốc" },
+      { "id": "phuquoc-s6-m2", "type": "photo", "url": "https://picsum.photos/seed/phuquoc-s6-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/phuquoc-s6-2/400/300", "caption": "Đoàn xe trên đường ven biển" }
+    ]
+  },
+  {
+    "id": "sapa-s1",
+    "destinationId": "sa-pa",
+    "type": "hotel",
+    "name": "Hôtel de la Coupole - MGallery",
+    "description": "Khách sạn 5 sao phong cách Đông Dương ngay trung tâm Sa Pa, cạnh ga cáp treo Fansipan. Nội thất xa hoa lấy cảm hứng từ thời trang Pháp thập niên 1920.",
+    "address": "1 Hoàng Liên, thị xã Sa Pa, Lào Cai",
+    "phone": "0214 362 9999",
+    "priceMin": 2000000,
+    "priceMax": 5000000,
+    "priceUnit": "đêm",
+    "rating": 4.8,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Hồ bơi trong nhà", "Spa", "Bữa sáng", "Cạnh ga cáp treo"],
+    "media": [
+      { "id": "sapa-s1-m1", "type": "photo", "url": "https://picsum.photos/seed/sapa-s1-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-s1-1/400/300", "caption": "Sảnh khách sạn phong cách Đông Dương" },
+      { "id": "sapa-s1-m2", "type": "photo", "url": "https://picsum.photos/seed/sapa-s1-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-s1-2/400/300", "caption": "Phòng Suite nhìn ra dãy Hoàng Liên Sơn" },
+      { "id": "sapa-s1-m3", "type": "photo", "url": "https://picsum.photos/seed/sapa-s1-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-s1-3/400/300", "caption": "Hồ bơi trong nhà ấm áp" }
+    ]
+  },
+  {
+    "id": "sapa-s2",
+    "destinationId": "sa-pa",
+    "type": "hotel",
+    "name": "Sapa Charm Hotel",
+    "description": "Khách sạn 4 sao view thung lũng Mường Hoa, phòng có cửa kính lớn đón sương sớm. Có bồn tắm nước nóng và nhà hàng món Việt - Âu.",
+    "address": "38 Mường Hoa, thị xã Sa Pa, Lào Cai",
+    "phone": "0214 386 6286",
+    "priceMin": 800000,
+    "priceMax": 1800000,
+    "priceUnit": "đêm",
+    "rating": 4.4,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Bữa sáng", "View thung lũng", "Bồn tắm nước nóng"],
+    "media": [
+      { "id": "sapa-s2-m1", "type": "photo", "url": "https://picsum.photos/seed/sapa-s2-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-s2-1/400/300", "caption": "Ban công nhìn xuống thung lũng Mường Hoa" },
+      { "id": "sapa-s2-m2", "type": "photo", "url": "https://picsum.photos/seed/sapa-s2-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-s2-2/400/300", "caption": "Phòng ngủ cửa kính đón nắng" }
+    ]
+  },
+  {
+    "id": "sapa-s3",
+    "destinationId": "sa-pa",
+    "type": "restaurant",
+    "name": "Nhà hàng A Quỳnh",
+    "description": "Quán đặc sản Tây Bắc nổi tiếng với lẩu cá hồi Sa Pa, thắng cố và lợn cắp nách. Không gian gỗ mộc mạc, ấm cúng giữa tiết trời se lạnh.",
+    "address": "15 Thạch Sơn, thị xã Sa Pa, Lào Cai",
+    "phone": "0214 387 1555",
+    "priceMin": 100000,
+    "priceMax": 400000,
+    "priceUnit": "suất",
+    "rating": 4.3,
+    "amenities": ["Chỗ đậu xe", "Phòng riêng", "Đặc sản Tây Bắc"],
+    "media": [
+      { "id": "sapa-s3-m1", "type": "photo", "url": "https://picsum.photos/seed/sapa-s3-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-s3-1/400/300", "caption": "Lẩu cá hồi Sa Pa nóng hổi" },
+      { "id": "sapa-s3-m2", "type": "photo", "url": "https://picsum.photos/seed/sapa-s3-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-s3-2/400/300", "caption": "Không gian gỗ ấm cúng" }
+    ]
+  },
+  {
+    "id": "sapa-s4",
+    "destinationId": "sa-pa",
+    "type": "attraction",
+    "name": "Cáp treo Fansipan Legend",
+    "description": "Tuyến cáp treo ba dây đạt hai kỷ lục Guinness đưa du khách lên đỉnh Fansipan 3.143 m chỉ trong 15 phút. Trên đỉnh có quần thể tâm linh và biển mây tuyệt đẹp.",
+    "address": "Ga Mường Hoa, thị xã Sa Pa, Lào Cai",
+    "phone": "0214 381 8888",
+    "priceMin": 750000,
+    "priceMax": 850000,
+    "priceUnit": "vé",
+    "rating": 4.7,
+    "amenities": ["Tàu hỏa leo núi", "Khu ẩm thực", "Quầy lưu niệm"],
+    "media": [
+      { "id": "sapa-s4-m1", "type": "photo", "url": "https://picsum.photos/seed/sapa-s4-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-s4-1/400/300", "caption": "Cabin cáp treo vượt thung lũng Mường Hoa" },
+      { "id": "sapa-s4-m2", "type": "photo", "url": "https://picsum.photos/seed/sapa-s4-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-s4-2/400/300", "caption": "Cột mốc 3.143 m trên đỉnh Fansipan" },
+      { "id": "sapa-s4-m3", "type": "photo", "url": "https://picsum.photos/seed/sapa-s4-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-s4-3/400/300", "caption": "Biển mây nhìn từ đỉnh" }
+    ]
+  },
+  {
+    "id": "sapa-s5",
+    "destinationId": "sa-pa",
+    "type": "transport",
+    "name": "Xe giường nằm Sao Việt Hà Nội - Sa Pa",
+    "description": "Xe giường nằm cao cấp chạy cao tốc Nội Bài - Lào Cai, đến thẳng trung tâm Sa Pa. Nhiều khung giờ ngày và đêm, phù hợp đi cuối tuần.",
+    "address": "Bến xe Sa Pa, thị xã Sa Pa, Lào Cai",
+    "priceMin": 300000,
+    "priceMax": 450000,
+    "priceUnit": "chuyến",
+    "rating": 4.2,
+    "amenities": ["Wifi trên xe", "Chăn đắp", "Nước uống miễn phí"],
+    "media": [
+      { "id": "sapa-s5-m1", "type": "photo", "url": "https://picsum.photos/seed/sapa-s5-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-s5-1/400/300", "caption": "Xe giường nằm trên cao tốc Nội Bài - Lào Cai" },
+      { "id": "sapa-s5-m2", "type": "photo", "url": "https://picsum.photos/seed/sapa-s5-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/sapa-s5-2/400/300", "caption": "Khoang giường nằm cao cấp" }
+    ]
+  },
+  {
+    "id": "hoian-s1",
+    "destinationId": "hoi-an",
+    "type": "hotel",
+    "name": "Anantara Hoi An Resort",
+    "description": "Resort 5 sao bên bờ sông Thu Bồn, cách phố cổ 10 phút đi bộ. Kiến trúc thuộc địa Pháp hòa quyện với vườn nhiệt đới xanh mát.",
+    "address": "1 Phạm Hồng Thái, Cẩm Châu, Hội An",
+    "phone": "0235 391 4555",
+    "priceMin": 2200000,
+    "priceMax": 5500000,
+    "priceUnit": "đêm",
+    "rating": 4.7,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Hồ bơi", "Spa", "Bữa sáng", "View sông"],
+    "media": [
+      { "id": "hoian-s1-m1", "type": "photo", "url": "https://picsum.photos/seed/hoian-s1-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-s1-1/400/300", "caption": "Resort bên bờ sông Thu Bồn" },
+      { "id": "hoian-s1-m2", "type": "photo", "url": "https://picsum.photos/seed/hoian-s1-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-s1-2/400/300", "caption": "Phòng Deluxe ban công vườn" },
+      { "id": "hoian-s1-m3", "type": "photo", "url": "https://picsum.photos/seed/hoian-s1-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-s1-3/400/300", "caption": "Hồ bơi giữa vườn nhiệt đới" }
+    ]
+  },
+  {
+    "id": "hoian-s2",
+    "destinationId": "hoi-an",
+    "type": "hotel",
+    "name": "La Siesta Hoi An Resort & Spa",
+    "description": "Resort 4 sao được khách quốc tế yêu thích với hai hồ bơi lớn và spa đạt nhiều giải thưởng. Xe đạp miễn phí để đạp vào phố cổ chỉ 5 phút.",
+    "address": "132 Hùng Vương, Thanh Hà, Hội An",
+    "phone": "0235 391 5915",
+    "priceMin": 1300000,
+    "priceMax": 3000000,
+    "priceUnit": "đêm",
+    "rating": 4.8,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Hồ bơi", "Xe đạp miễn phí", "Bữa sáng", "Spa"],
+    "media": [
+      { "id": "hoian-s2-m1", "type": "photo", "url": "https://picsum.photos/seed/hoian-s2-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-s2-1/400/300", "caption": "Hồ bơi chính của resort" },
+      { "id": "hoian-s2-m2", "type": "photo", "url": "https://picsum.photos/seed/hoian-s2-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-s2-2/400/300", "caption": "Phòng nghỉ phong cách truyền thống" }
+    ]
+  },
+  {
+    "id": "hoian-s3",
+    "destinationId": "hoi-an",
+    "type": "restaurant",
+    "name": "Cơm gà Bà Buội",
+    "description": "Quán cơm gà gia truyền hơn 60 năm giữa lòng phố cổ. Gà ta xé trộn hành tây, rau răm ăn cùng cơm nghệ vàng ươm dẻo thơm.",
+    "address": "22 Phan Chu Trinh, Minh An, Hội An",
+    "phone": "0905 767 999",
+    "priceMin": 40000,
+    "priceMax": 120000,
+    "priceUnit": "suất",
+    "rating": 4.4,
+    "amenities": ["Mang đi", "Phục vụ nhanh"],
+    "media": [
+      { "id": "hoian-s3-m1", "type": "photo", "url": "https://picsum.photos/seed/hoian-s3-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-s3-1/400/300", "caption": "Đĩa cơm gà vàng ươm" },
+      { "id": "hoian-s3-m2", "type": "photo", "url": "https://picsum.photos/seed/hoian-s3-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-s3-2/400/300", "caption": "Quán nhỏ giữa phố cổ" }
+    ]
+  },
+  {
+    "id": "hoian-s4",
+    "destinationId": "hoi-an",
+    "type": "restaurant",
+    "name": "Nhà hàng Morning Glory",
+    "description": "Nhà hàng của đầu bếp Trịnh Diễm Vy chuyên món Hội An truyền thống như cao lầu, bánh vạc, hoành thánh. Không gian nhà cổ hai tầng nhìn ra phố đèn lồng.",
+    "address": "106 Nguyễn Thái Học, Minh An, Hội An",
+    "phone": "0235 224 1555",
+    "priceMin": 90000,
+    "priceMax": 350000,
+    "priceUnit": "suất",
+    "rating": 4.5,
+    "amenities": ["Nhà cổ hai tầng", "Thực đơn song ngữ", "Lớp học nấu ăn"],
+    "media": [
+      { "id": "hoian-s4-m1", "type": "photo", "url": "https://picsum.photos/seed/hoian-s4-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-s4-1/400/300", "caption": "Cao lầu Hội An truyền thống" },
+      { "id": "hoian-s4-m2", "type": "photo", "url": "https://picsum.photos/seed/hoian-s4-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-s4-2/400/300", "caption": "Ban công nhìn ra phố đèn lồng" }
+    ]
+  },
+  {
+    "id": "hoian-s5",
+    "destinationId": "hoi-an",
+    "type": "attraction",
+    "name": "Vé tham quan phố cổ Hội An",
+    "description": "Vé vào khu phố cổ bao gồm lựa chọn tham quan các điểm di sản như Chùa Cầu, nhà cổ Tấn Ký, hội quán Phúc Kiến. Buổi tối có biểu diễn nghệ thuật dân gian tại các góc phố.",
+    "address": "Văn phòng hướng dẫn tham quan, 78 Lê Lợi, Minh An, Hội An",
+    "phone": "0235 386 2715",
+    "priceMin": 80000,
+    "priceMax": 120000,
+    "priceUnit": "vé",
+    "rating": 4.6,
+    "amenities": ["Hướng dẫn viên theo yêu cầu", "Bản đồ miễn phí"],
+    "media": [
+      { "id": "hoian-s5-m1", "type": "photo", "url": "https://picsum.photos/seed/hoian-s5-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-s5-1/400/300", "caption": "Nhà cổ Tấn Ký hơn 200 năm tuổi" },
+      { "id": "hoian-s5-m2", "type": "photo", "url": "https://picsum.photos/seed/hoian-s5-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-s5-2/400/300", "caption": "Hội quán Phúc Kiến rực rỡ" },
+      { "id": "hoian-s5-m3", "type": "photo", "url": "https://picsum.photos/seed/hoian-s5-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-s5-3/400/300", "caption": "Biểu diễn bài chòi buổi tối" }
+    ]
+  },
+  {
+    "id": "hoian-s6",
+    "destinationId": "hoi-an",
+    "type": "transport",
+    "name": "Xích lô tham quan phố cổ",
+    "description": "Đội xích lô du lịch đưa khách dạo một vòng phố cổ qua Chùa Cầu, chợ Hội An và bờ sông Hoài. Bác tài thân thiện, am hiểu lịch sử từng góc phố.",
+    "address": "Bến xích lô đường Trần Phú, Minh An, Hội An",
+    "priceMin": 150000,
+    "priceMax": 250000,
+    "priceUnit": "chuyến",
+    "rating": 4.3,
+    "amenities": [],
+    "media": [
+      { "id": "hoian-s6-m1", "type": "photo", "url": "https://picsum.photos/seed/hoian-s6-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-s6-1/400/300", "caption": "Đoàn xích lô qua phố đèn lồng" },
+      { "id": "hoian-s6-m2", "type": "photo", "url": "https://picsum.photos/seed/hoian-s6-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hoian-s6-2/400/300", "caption": "Xích lô bên bờ sông Hoài" }
+    ]
+  },
+  {
+    "id": "danang-s1",
+    "destinationId": "da-nang",
+    "type": "hotel",
+    "name": "Novotel Danang Premier Han River",
+    "description": "Khách sạn 5 sao 37 tầng bên bờ sông Hàn với tầm nhìn trọn vẹn Cầu Rồng và thành phố. Sky bar tầng thượng là điểm ngắm pháo hoa lý tưởng.",
+    "address": "36 Bạch Đằng, Hải Châu, Đà Nẵng",
+    "phone": "0236 392 9999",
+    "priceMin": 1500000,
+    "priceMax": 3800000,
+    "priceUnit": "đêm",
+    "rating": 4.6,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Hồ bơi", "Sky bar", "Bữa sáng", "Phòng gym"],
+    "media": [
+      { "id": "danang-s1-m1", "type": "photo", "url": "https://picsum.photos/seed/danang-s1-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-s1-1/400/300", "caption": "Khách sạn bên bờ sông Hàn" },
+      { "id": "danang-s1-m2", "type": "photo", "url": "https://picsum.photos/seed/danang-s1-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-s1-2/400/300", "caption": "Phòng Executive nhìn ra Cầu Rồng" },
+      { "id": "danang-s1-m3", "type": "photo", "url": "https://picsum.photos/seed/danang-s1-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-s1-3/400/300", "caption": "Sky bar tầng thượng về đêm" }
+    ]
+  },
+  {
+    "id": "danang-s2",
+    "destinationId": "da-nang",
+    "type": "hotel",
+    "name": "Sala Danang Beach Hotel",
+    "description": "Khách sạn 4 sao đối diện biển Mỹ Khê với hồ bơi vô cực trên tầng thượng. Phòng thiết kế hiện đại, đi bộ 2 phút là chạm cát.",
+    "address": "36-38 Lâm Hoành, Sơn Trà, Đà Nẵng",
+    "phone": "0236 392 5555",
+    "priceMin": 900000,
+    "priceMax": 2200000,
+    "priceUnit": "đêm",
+    "rating": 4.5,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Hồ bơi vô cực", "Bữa sáng", "Gần biển Mỹ Khê"],
+    "media": [
+      { "id": "danang-s2-m1", "type": "photo", "url": "https://picsum.photos/seed/danang-s2-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-s2-1/400/300", "caption": "Hồ bơi vô cực tầng thượng" },
+      { "id": "danang-s2-m2", "type": "photo", "url": "https://picsum.photos/seed/danang-s2-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-s2-2/400/300", "caption": "Phòng đôi hướng biển Mỹ Khê" }
+    ]
+  },
+  {
+    "id": "danang-s3",
+    "destinationId": "da-nang",
+    "type": "restaurant",
+    "name": "Hải sản Bé Mặn",
+    "description": "Quán hải sản bình dân ven biển nổi tiếng với tôm hùm, mực nướng sa tế và ốc hương rang muối. Hải sản tươi sống chọn tại bể, giá niêm yết rõ ràng.",
+    "address": "Lô 14 Võ Nguyên Giáp, Sơn Trà, Đà Nẵng",
+    "phone": "0905 207 848",
+    "priceMin": 100000,
+    "priceMax": 500000,
+    "priceUnit": "suất",
+    "rating": 4.3,
+    "amenities": ["Chỗ đậu xe", "Hải sản bể sống", "Gần biển"],
+    "media": [
+      { "id": "danang-s3-m1", "type": "photo", "url": "https://picsum.photos/seed/danang-s3-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-s3-1/400/300", "caption": "Mực nướng sa tế thơm lừng" },
+      { "id": "danang-s3-m2", "type": "photo", "url": "https://picsum.photos/seed/danang-s3-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-s3-2/400/300", "caption": "Quán đông khách buổi tối" }
+    ]
+  },
+  {
+    "id": "danang-s4",
+    "destinationId": "da-nang",
+    "type": "attraction",
+    "name": "Sun World Ba Na Hills",
+    "description": "Khu du lịch trên đỉnh núi Chúa với Cầu Vàng nổi tiếng thế giới, làng Pháp cổ kính và công viên Fantasy trong nhà. Cáp treo lên đỉnh đạt nhiều kỷ lục thế giới.",
+    "address": "Thôn An Sơn, Hòa Ninh, Hòa Vang, Đà Nẵng",
+    "phone": "0236 379 1999",
+    "priceMin": 750000,
+    "priceMax": 950000,
+    "priceUnit": "vé",
+    "rating": 4.6,
+    "amenities": ["Cáp treo", "Buffet trưa", "Công viên trong nhà", "Xe trung chuyển"],
+    "media": [
+      { "id": "danang-s4-m1", "type": "photo", "url": "https://picsum.photos/seed/danang-s4-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-s4-1/400/300", "caption": "Cầu Vàng trên đôi bàn tay đá" },
+      { "id": "danang-s4-m2", "type": "photo", "url": "https://picsum.photos/seed/danang-s4-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-s4-2/400/300", "caption": "Làng Pháp trên đỉnh Bà Nà" },
+      { "id": "danang-s4-m3", "type": "photo", "url": "https://picsum.photos/seed/danang-s4-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-s4-3/400/300", "caption": "Cáp treo xuyên mây" }
+    ]
+  },
+  {
+    "id": "danang-s5",
+    "destinationId": "da-nang",
+    "type": "transport",
+    "name": "Thuê xe máy Anh Khoa Đà Nẵng",
+    "description": "Dịch vụ cho thuê xe máy giao tận khách sạn, xe mới bảo dưỡng định kỳ. Thủ tục nhanh gọn, tặng kèm bản đồ các cung đường ven biển đẹp.",
+    "address": "142 Nguyễn Văn Thoại, Ngũ Hành Sơn, Đà Nẵng",
+    "phone": "0935 555 868",
+    "priceMin": 120000,
+    "priceMax": 200000,
+    "priceUnit": "chuyến",
+    "rating": 4.4,
+    "amenities": ["Giao xe tận nơi", "Mũ bảo hiểm kèm theo"],
+    "media": [
+      { "id": "danang-s5-m1", "type": "photo", "url": "https://picsum.photos/seed/danang-s5-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-s5-1/400/300", "caption": "Dàn xe máy đời mới" },
+      { "id": "danang-s5-m2", "type": "photo", "url": "https://picsum.photos/seed/danang-s5-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/danang-s5-2/400/300", "caption": "Cung đường ven biển Sơn Trà" }
+    ]
+  },
+  {
+    "id": "nhatrang-s1",
+    "destinationId": "nha-trang",
+    "type": "hotel",
+    "name": "Liberty Central Nha Trang",
+    "description": "Khách sạn 4 sao ngay góc phố Trần Phú - Biệt Thự, đối diện bãi biển. Hồ bơi tầng thượng và rooftop bar nhìn trọn vịnh Nha Trang.",
+    "address": "9 Biệt Thự, Lộc Thọ, Nha Trang",
+    "phone": "0258 352 9555",
+    "priceMin": 1000000,
+    "priceMax": 2400000,
+    "priceUnit": "đêm",
+    "rating": 4.5,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Hồ bơi tầng thượng", "Bữa sáng", "Rooftop bar"],
+    "media": [
+      { "id": "nhatrang-s1-m1", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-s1-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-s1-1/400/300", "caption": "Hồ bơi tầng thượng nhìn ra vịnh" },
+      { "id": "nhatrang-s1-m2", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-s1-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-s1-2/400/300", "caption": "Phòng Deluxe hướng biển" },
+      { "id": "nhatrang-s1-m3", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-s1-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-s1-3/400/300", "caption": "Rooftop bar lúc hoàng hôn" }
+    ]
+  },
+  {
+    "id": "nhatrang-s2",
+    "destinationId": "nha-trang",
+    "type": "hotel",
+    "name": "Mường Thanh Grand Nha Trang",
+    "description": "Khách sạn 4 sao trên đường Trần Phú, băng qua đường là tới bãi tắm trung tâm. Phòng tầng cao nhìn thẳng ra biển, giá tốt cho nhóm đông.",
+    "address": "60 Trần Phú, Lộc Thọ, Nha Trang",
+    "phone": "0258 388 2222",
+    "priceMin": 750000,
+    "priceMax": 1800000,
+    "priceUnit": "đêm",
+    "rating": 4.2,
+    "maxGuests": 5,
+    "amenities": ["Wifi miễn phí", "Hồ bơi", "Bữa sáng", "Đối diện bãi biển"],
+    "media": [
+      { "id": "nhatrang-s2-m1", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-s2-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-s2-1/400/300", "caption": "Khách sạn trên đường Trần Phú" },
+      { "id": "nhatrang-s2-m2", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-s2-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-s2-2/400/300", "caption": "Phòng gia đình tầng cao nhìn ra biển" }
+    ]
+  },
+  {
+    "id": "nhatrang-s3",
+    "destinationId": "nha-trang",
+    "type": "restaurant",
+    "name": "Nem nướng Đặng Văn Quyên",
+    "description": "Thương hiệu nem nướng Ninh Hòa lâu đời nhất Nha Trang. Nem nướng than hoa cuốn bánh tráng rau sống, chấm nước tương đậu phộng đặc chế.",
+    "address": "16A Lãn Ông, Xương Huân, Nha Trang",
+    "phone": "0258 382 6737",
+    "priceMin": 50000,
+    "priceMax": 150000,
+    "priceUnit": "suất",
+    "rating": 4.4,
+    "amenities": ["Mang đi", "Phục vụ nhanh", "Mở cửa cả ngày"],
+    "media": [
+      { "id": "nhatrang-s3-m1", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-s3-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-s3-1/400/300", "caption": "Nem nướng than hoa cuốn rau sống" },
+      { "id": "nhatrang-s3-m2", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-s3-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-s3-2/400/300", "caption": "Mâm nem đầy đặn cho nhóm 4 người" }
+    ]
+  },
+  {
+    "id": "nhatrang-s4",
+    "destinationId": "nha-trang",
+    "type": "attraction",
+    "name": "VinWonders Nha Trang",
+    "description": "Công viên giải trí trên đảo Hòn Tre với tàu lượn, công viên nước và thủy cung lớn. Di chuyển ra đảo bằng cáp treo vượt biển hoặc tàu cao tốc.",
+    "address": "Đảo Hòn Tre, Vĩnh Nguyên, Nha Trang",
+    "phone": "1900 6677",
+    "priceMin": 600000,
+    "priceMax": 950000,
+    "priceUnit": "vé",
+    "rating": 4.5,
+    "amenities": ["Cáp treo vượt biển", "Công viên nước", "Thủy cung", "Show nhạc nước"],
+    "media": [
+      { "id": "nhatrang-s4-m1", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-s4-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-s4-1/400/300", "caption": "Cổng vào VinWonders trên đảo Hòn Tre" },
+      { "id": "nhatrang-s4-m2", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-s4-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-s4-2/400/300", "caption": "Tàu lượn siêu tốc ven biển" },
+      { "id": "nhatrang-s4-m3", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-s4-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-s4-3/400/300", "caption": "Thủy cung vòm kính" }
+    ]
+  },
+  {
+    "id": "nhatrang-s5",
+    "destinationId": "nha-trang",
+    "type": "transport",
+    "name": "Tàu cao tốc bến Cầu Đá - tour 3 đảo",
+    "description": "Tàu cao tốc đưa khách tham quan Hòn Mun, Hòn Một và làng chài trong ngày. Bao gồm dụng cụ lặn ngắm san hô và bữa trưa hải sản trên tàu.",
+    "address": "Bến tàu du lịch Cầu Đá, Vĩnh Nguyên, Nha Trang",
+    "priceMin": 300000,
+    "priceMax": 550000,
+    "priceUnit": "chuyến",
+    "rating": 4.1,
+    "amenities": ["Áo phao", "Dụng cụ lặn", "Bữa trưa trên tàu"],
+    "media": [
+      { "id": "nhatrang-s5-m1", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-s5-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-s5-1/400/300", "caption": "Tàu cao tốc rời bến Cầu Đá" },
+      { "id": "nhatrang-s5-m2", "type": "photo", "url": "https://picsum.photos/seed/nhatrang-s5-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/nhatrang-s5-2/400/300", "caption": "Lặn ngắm san hô tại Hòn Mun" }
+    ]
+  },
+  {
+    "id": "hue-s1",
+    "destinationId": "hue",
+    "type": "hotel",
+    "name": "Khách sạn Saigon Morin",
+    "description": "Khách sạn lâu đời nhất miền Trung từ năm 1901, nằm ngay đầu cầu Trường Tiền. Kiến trúc Pháp cổ điển với sân trong rợp bóng cây.",
+    "address": "30 Lê Lợi, Phú Hội, TP. Huế",
+    "phone": "0234 382 3526",
+    "priceMin": 1200000,
+    "priceMax": 2800000,
+    "priceUnit": "đêm",
+    "rating": 4.5,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Hồ bơi", "Bữa sáng", "Nhà hàng sân vườn"],
+    "media": [
+      { "id": "hue-s1-m1", "type": "photo", "url": "https://picsum.photos/seed/hue-s1-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-s1-1/400/300", "caption": "Mặt tiền khách sạn từ năm 1901" },
+      { "id": "hue-s1-m2", "type": "photo", "url": "https://picsum.photos/seed/hue-s1-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-s1-2/400/300", "caption": "Sân trong rợp bóng cây" },
+      { "id": "hue-s1-m3", "type": "photo", "url": "https://picsum.photos/seed/hue-s1-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-s1-3/400/300", "caption": "Phòng Colonial Deluxe" }
+    ]
+  },
+  {
+    "id": "hue-s2",
+    "destinationId": "hue",
+    "type": "hotel",
+    "name": "Êmm Hotel Huế",
+    "description": "Khách sạn 4 sao phong cách tối giản trên trục đường Lý Thường Kiệt, gần phố Tây. Giá hợp lý, bữa sáng món Huế phong phú.",
+    "address": "15 Lý Thường Kiệt, Phú Nhuận, TP. Huế",
+    "phone": "0234 394 1111",
+    "priceMin": 650000,
+    "priceMax": 1400000,
+    "priceUnit": "đêm",
+    "rating": 4.4,
+    "maxGuests": 3,
+    "amenities": ["Wifi miễn phí", "Bữa sáng", "Hồ bơi", "Quầy bar"],
+    "media": [
+      { "id": "hue-s2-m1", "type": "photo", "url": "https://picsum.photos/seed/hue-s2-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-s2-1/400/300", "caption": "Sảnh khách sạn tối giản" },
+      { "id": "hue-s2-m2", "type": "photo", "url": "https://picsum.photos/seed/hue-s2-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-s2-2/400/300", "caption": "Phòng đôi ban công phố" }
+    ]
+  },
+  {
+    "id": "hue-s3",
+    "destinationId": "hue",
+    "type": "restaurant",
+    "name": "Bún bò Huế Mệ Kéo",
+    "description": "Quán bún bò gia truyền nổi tiếng với nước dùng đậm vị sả mắm ruốc, chả cua tự làm. Mở từ sáng sớm, thường hết hàng trước trưa.",
+    "address": "20 Bạch Đằng, Phú Cát, TP. Huế",
+    "priceMin": 35000,
+    "priceMax": 70000,
+    "priceUnit": "suất",
+    "rating": 4.6,
+    "amenities": ["Mở từ 5h30", "Phục vụ nhanh"],
+    "media": [
+      { "id": "hue-s3-m1", "type": "photo", "url": "https://picsum.photos/seed/hue-s3-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-s3-1/400/300", "caption": "Tô bún bò Huế chả cua" },
+      { "id": "hue-s3-m2", "type": "photo", "url": "https://picsum.photos/seed/hue-s3-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-s3-2/400/300", "caption": "Nồi nước dùng nghi ngút buổi sớm" }
+    ]
+  },
+  {
+    "id": "hue-s4",
+    "destinationId": "hue",
+    "type": "attraction",
+    "name": "Vé tham quan Đại Nội Huế",
+    "description": "Quần thể Hoàng thành rộng 520 ha với Ngọ Môn, điện Thái Hòa và Tử Cấm Thành. Buổi tối có chương trình trình diễn áo dài và nhã nhạc cung đình.",
+    "address": "Cửa Ngọ Môn, đường 23/8, Thuận Hòa, TP. Huế",
+    "phone": "0234 350 1143",
+    "priceMin": 150000,
+    "priceMax": 200000,
+    "priceUnit": "vé",
+    "rating": 4.7,
+    "amenities": ["Xe điện nội khu", "Thuyết minh tự động", "Hướng dẫn viên"],
+    "media": [
+      { "id": "hue-s4-m1", "type": "photo", "url": "https://picsum.photos/seed/hue-s4-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-s4-1/400/300", "caption": "Ngọ Môn nhìn từ Kỳ Đài" },
+      { "id": "hue-s4-m2", "type": "photo", "url": "https://picsum.photos/seed/hue-s4-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-s4-2/400/300", "caption": "Điện Thái Hòa sơn son thếp vàng" },
+      { "id": "hue-s4-m3", "type": "photo", "url": "https://picsum.photos/seed/hue-s4-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-s4-3/400/300", "caption": "Hành lang Tử Cấm Thành" }
+    ]
+  },
+  {
+    "id": "hue-s5",
+    "destinationId": "hue",
+    "type": "transport",
+    "name": "Thuyền rồng sông Hương",
+    "description": "Du thuyền rồng truyền thống đưa khách ngược dòng sông Hương thăm chùa Thiên Mụ và điện Hòn Chén. Buổi tối có chương trình ca Huế trên thuyền.",
+    "address": "Bến thuyền Tòa Khâm, 49 Lê Lợi, TP. Huế",
+    "phone": "0234 382 8128",
+    "priceMin": 150000,
+    "priceMax": 350000,
+    "priceUnit": "chuyến",
+    "rating": 4.2,
+    "amenities": ["Áo phao", "Ca Huế trên thuyền"],
+    "media": [
+      { "id": "hue-s5-m1", "type": "photo", "url": "https://picsum.photos/seed/hue-s5-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-s5-1/400/300", "caption": "Thuyền rồng trên sông Hương" },
+      { "id": "hue-s5-m2", "type": "photo", "url": "https://picsum.photos/seed/hue-s5-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/hue-s5-2/400/300", "caption": "Đêm ca Huế trên thuyền" }
+    ]
+  },
+  {
+    "id": "ninhbinh-s1",
+    "destinationId": "ninh-binh",
+    "type": "hotel",
+    "name": "Ninh Binh Hidden Charm Hotel & Resort",
+    "description": "Resort 4 sao dưới chân núi đá vôi, cách bến thuyền Tam Cốc 1 km. Hồ bơi ngoài trời nhìn thẳng ra cánh đồng lúa và dãy núi trùng điệp.",
+    "address": "Số 9 Tam Cốc - Bích Động, Ninh Hải, Hoa Lư, Ninh Bình",
+    "phone": "0229 388 8555",
+    "priceMin": 900000,
+    "priceMax": 2200000,
+    "priceUnit": "đêm",
+    "rating": 4.5,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Hồ bơi", "Bữa sáng", "Xe đạp miễn phí", "Spa"],
+    "media": [
+      { "id": "ninhbinh-s1-m1", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-s1-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-s1-1/400/300", "caption": "Hồ bơi nhìn ra núi đá vôi" },
+      { "id": "ninhbinh-s1-m2", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-s1-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-s1-2/400/300", "caption": "Phòng Bungalow giữa vườn" },
+      { "id": "ninhbinh-s1-m3", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-s1-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-s1-3/400/300", "caption": "Resort lúc bình minh" }
+    ]
+  },
+  {
+    "id": "ninhbinh-s2",
+    "destinationId": "ninh-binh",
+    "type": "hotel",
+    "name": "Tam Coc Garden Homestay",
+    "description": "Homestay yên bình giữa cánh đồng lúa Tam Cốc với những căn bungalow mái ngói đỏ. Chủ nhà thân thiện, cho mượn xe đạp dạo quanh làng quê.",
+    "address": "Thôn Hải Nham, Ninh Hải, Hoa Lư, Ninh Bình",
+    "phone": "0915 668 286",
+    "priceMin": 450000,
+    "priceMax": 1100000,
+    "priceUnit": "đêm",
+    "rating": 4.6,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Bữa sáng", "Xe đạp miễn phí", "View đồng lúa"],
+    "media": [
+      { "id": "ninhbinh-s2-m1", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-s2-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-s2-1/400/300", "caption": "Bungalow giữa cánh đồng lúa" },
+      { "id": "ninhbinh-s2-m2", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-s2-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-s2-2/400/300", "caption": "Hiên nhà nhìn ra núi" }
+    ]
+  },
+  {
+    "id": "ninhbinh-s3",
+    "destinationId": "ninh-binh",
+    "type": "restaurant",
+    "name": "Nhà hàng Đức Dê",
+    "description": "Nhà hàng chuyên thịt dê núi Ninh Bình với hơn 20 món từ dê tái chanh, dê hấp đến lẩu dê. Cơm cháy chà bông giòn rụm là món ăn kèm không thể thiếu.",
+    "address": "446 Nguyễn Huệ, Ninh Khánh, TP. Ninh Bình",
+    "phone": "0229 388 1235",
+    "priceMin": 80000,
+    "priceMax": 350000,
+    "priceUnit": "suất",
+    "rating": 4.3,
+    "amenities": ["Chỗ đậu xe", "Phòng riêng", "Phục vụ nhóm đông"],
+    "media": [
+      { "id": "ninhbinh-s3-m1", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-s3-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-s3-1/400/300", "caption": "Dê tái chanh đặc sản" },
+      { "id": "ninhbinh-s3-m2", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-s3-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-s3-2/400/300", "caption": "Cơm cháy chà bông giòn rụm" }
+    ]
+  },
+  {
+    "id": "ninhbinh-s4",
+    "destinationId": "ninh-binh",
+    "type": "attraction",
+    "name": "Khu du lịch sinh thái Tràng An",
+    "description": "Hành trình thuyền nan 3 giờ luồn qua các hang động xuyên núi và những thung nước xanh ngắt. Có 3 tuyến tham quan, tuyến 2 đi qua phim trường Kong: Skull Island.",
+    "address": "Bến thuyền Tràng An, Trường Yên, Hoa Lư, Ninh Bình",
+    "phone": "0229 362 0033",
+    "priceMin": 250000,
+    "priceMax": 250000,
+    "priceUnit": "vé",
+    "rating": 4.8,
+    "amenities": ["Áo phao", "Bãi đậu xe", "Nhà chờ"],
+    "media": [
+      { "id": "ninhbinh-s4-m1", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-s4-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-s4-1/400/300", "caption": "Thuyền nan luồn qua hang Sáng" },
+      { "id": "ninhbinh-s4-m2", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-s4-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-s4-2/400/300", "caption": "Thung nước xanh giữa núi đá vôi" },
+      { "id": "ninhbinh-s4-m3", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-s4-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-s4-3/400/300", "caption": "Phim trường làng thổ dân" }
+    ]
+  },
+  {
+    "id": "ninhbinh-s5",
+    "destinationId": "ninh-binh",
+    "type": "transport",
+    "name": "Xe limousine Tràng An Hà Nội - Ninh Bình",
+    "description": "Xe limousine 9 chỗ đón trả tận nơi tại Hà Nội và các khách sạn khu Tam Cốc, Tràng An. Chạy nhiều chuyến mỗi ngày, đặt chỗ qua điện thoại.",
+    "address": "Bến xe trung tâm TP. Ninh Bình",
+    "priceMin": 120000,
+    "priceMax": 180000,
+    "priceUnit": "chuyến",
+    "rating": 4.3,
+    "amenities": ["Đón trả tận nơi", "Wifi trên xe"],
+    "media": [
+      { "id": "ninhbinh-s5-m1", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-s5-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-s5-1/400/300", "caption": "Xe limousine 9 chỗ ghế da" },
+      { "id": "ninhbinh-s5-m2", "type": "photo", "url": "https://picsum.photos/seed/ninhbinh-s5-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/ninhbinh-s5-2/400/300", "caption": "Xe trên đường về Tam Cốc" }
+    ]
+  },
+  {
+    "id": "muine-s1",
+    "destinationId": "mui-ne",
+    "type": "hotel",
+    "name": "The Cliff Resort & Residences",
+    "description": "Resort 4 sao trên triền đồi hướng thẳng ra biển Phan Thiết với hồ bơi vô cực nổi tiếng. Phong cách thiết kế lấy cảm hứng từ những con sóng.",
+    "address": "Khu phố 5, Phú Hài, TP. Phan Thiết, Bình Thuận",
+    "phone": "0252 371 9111",
+    "priceMin": 1400000,
+    "priceMax": 3500000,
+    "priceUnit": "đêm",
+    "rating": 4.6,
+    "maxGuests": 4,
+    "amenities": ["Wifi miễn phí", "Hồ bơi vô cực", "Bãi biển riêng", "Bữa sáng", "Spa"],
+    "media": [
+      { "id": "muine-s1-m1", "type": "photo", "url": "https://picsum.photos/seed/muine-s1-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-s1-1/400/300", "caption": "Hồ bơi vô cực hướng biển" },
+      { "id": "muine-s1-m2", "type": "photo", "url": "https://picsum.photos/seed/muine-s1-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-s1-2/400/300", "caption": "Phòng Ocega view biển" },
+      { "id": "muine-s1-m3", "type": "photo", "url": "https://picsum.photos/seed/muine-s1-3/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-s1-3/400/300", "caption": "Bãi biển riêng của resort" }
+    ]
+  },
+  {
+    "id": "muine-s2",
+    "destinationId": "mui-ne",
+    "type": "hotel",
+    "name": "Mũi Né Bay Resort",
+    "description": "Resort 3 sao rưỡi nằm trên đồi nhìn xuống vịnh Mũi Né, vườn dừa xanh mát. Giá dễ chịu, phù hợp gia đình và nhóm bạn đi cuối tuần.",
+    "address": "200 Nguyễn Đình Chiểu, Hàm Tiến, TP. Phan Thiết, Bình Thuận",
+    "phone": "0252 374 3666",
+    "priceMin": 700000,
+    "priceMax": 1600000,
+    "priceUnit": "đêm",
+    "rating": 4.2,
+    "maxGuests": 5,
+    "amenities": ["Wifi miễn phí", "Hồ bơi", "Bữa sáng", "Vườn dừa"],
+    "media": [
+      { "id": "muine-s2-m1", "type": "photo", "url": "https://picsum.photos/seed/muine-s2-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-s2-1/400/300", "caption": "Hồ bơi giữa vườn dừa" },
+      { "id": "muine-s2-m2", "type": "photo", "url": "https://picsum.photos/seed/muine-s2-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-s2-2/400/300", "caption": "Bungalow nhìn xuống vịnh Mũi Né" }
+    ]
+  },
+  {
+    "id": "muine-s3",
+    "destinationId": "mui-ne",
+    "type": "restaurant",
+    "name": "Quán hải sản Cây Bàng",
+    "description": "Quán hải sản lâu đời bên bờ biển Hàm Tiến, nổi tiếng với lẩu cá bớp và sò điệp nướng mỡ hành. Ngồi ăn nghe sóng vỗ ngay dưới chân.",
+    "address": "Khu phố 1, Hàm Tiến, TP. Phan Thiết, Bình Thuận",
+    "phone": "0252 384 7009",
+    "priceMin": 100000,
+    "priceMax": 450000,
+    "priceUnit": "suất",
+    "rating": 4.3,
+    "amenities": ["View biển", "Chỗ đậu xe", "Hải sản tươi sống"],
+    "media": [
+      { "id": "muine-s3-m1", "type": "photo", "url": "https://picsum.photos/seed/muine-s3-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-s3-1/400/300", "caption": "Sò điệp nướng mỡ hành" },
+      { "id": "muine-s3-m2", "type": "photo", "url": "https://picsum.photos/seed/muine-s3-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-s3-2/400/300", "caption": "Bàn ăn sát mép biển" }
+    ]
+  },
+  {
+    "id": "muine-s4",
+    "destinationId": "mui-ne",
+    "type": "attraction",
+    "name": "Đồi cát bay Mũi Né",
+    "description": "Đồi cát vàng cam khổng lồ thay hình đổi dạng theo gió, đẹp nhất lúc bình minh và hoàng hôn. Trải nghiệm trượt cát bằng ván nhựa vui nhộn cho mọi lứa tuổi.",
+    "address": "Phường Mũi Né, TP. Phan Thiết, Bình Thuận",
+    "priceMin": 20000,
+    "priceMax": 100000,
+    "priceUnit": "vé",
+    "rating": 4.1,
+    "amenities": ["Thuê ván trượt cát", "Bãi đậu xe"],
+    "media": [
+      { "id": "muine-s4-m1", "type": "photo", "url": "https://picsum.photos/seed/muine-s4-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-s4-1/400/300", "caption": "Đồi cát vàng cam lúc bình minh" },
+      { "id": "muine-s4-m2", "type": "photo", "url": "https://picsum.photos/seed/muine-s4-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-s4-2/400/300", "caption": "Trượt cát bằng ván nhựa" }
+    ]
+  },
+  {
+    "id": "muine-s5",
+    "destinationId": "mui-ne",
+    "type": "transport",
+    "name": "Tour xe Jeep Bàu Trắng - Đồi cát",
+    "description": "Xe Jeep mui trần đưa khách săn bình minh ở Bàu Trắng, đồi cát bay và làng chài Mũi Né. Khởi hành 4h30 sáng hoặc 14h chiều, tài xế kiêm hướng dẫn nhiệt tình.",
+    "address": "97 Nguyễn Đình Chiểu, Hàm Tiến, TP. Phan Thiết, Bình Thuận",
+    "phone": "0908 400 599",
+    "priceMin": 500000,
+    "priceMax": 900000,
+    "priceUnit": "chuyến",
+    "rating": 4.4,
+    "amenities": ["Xe mui trần", "Nước uống miễn phí", "Đón tại resort"],
+    "media": [
+      { "id": "muine-s5-m1", "type": "photo", "url": "https://picsum.photos/seed/muine-s5-1/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-s5-1/400/300", "caption": "Xe Jeep trên đồi cát Bàu Trắng" },
+      { "id": "muine-s5-m2", "type": "photo", "url": "https://picsum.photos/seed/muine-s5-2/1200/800", "thumbnailUrl": "https://picsum.photos/seed/muine-s5-2/400/300", "caption": "Đoàn Jeep đón bình minh" }
+    ]
+  }
+]
