@@ -13,4 +13,6 @@ abstract final class AppRadius {
   static const double md = 12;
   static const double lg = 16;
   static const double xl = 24;
+  static const double xxl = 30; // bo góc ảnh/thẻ lớn theo Figma
+  static const double pill = 999; // nút bo tròn hết
 }

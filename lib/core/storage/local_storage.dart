@@ -8,6 +8,8 @@ abstract final class StorageKeys {
   static const sessionUserId = 'session_user_id';
   static const localReviews = 'local_reviews'; // review user tự đăng
   static const coinTransactions = 'coin_transactions'; // mọi giao dịch xu
+  static const onboardingSeen = 'onboarding_seen'; // đã xem onboarding chưa
+  static const scheduleItems = 'schedule_items'; // lịch trình user tự thêm
 }
 
 /// Wrapper SharedPreferences: đọc/ghi JSON list — nơi duy nhất đụng prefs.
@@ -20,6 +22,10 @@ class LocalStorage {
 
   Future<void> setString(String key, String value) =>
       _prefs.setString(key, value);
+
+  bool getBool(String key) => _prefs.getBool(key) ?? false;
+
+  Future<void> setBool(String key, bool value) => _prefs.setBool(key, value);
 
   Future<void> remove(String key) async {
     await _prefs.remove(key);

@@ -6,7 +6,9 @@ import '../../../../app/router/route_paths.dart';
 import '../../../../core/constants/app_strings.dart';
 import '../../../../core/theme/app_colors.dart';
 import '../../../../core/theme/app_spacing.dart';
+import '../../../../core/theme/app_typography.dart';
 import '../providers/auth_controller.dart';
+import '../widgets/auth_widgets.dart';
 
 class LoginScreen extends ConsumerStatefulWidget {
   const LoginScreen({super.key, this.redirectTo});
@@ -22,6 +24,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
   final _emailController = TextEditingController();
   final _passwordController = TextEditingController();
   bool _obscure = true;
+  bool _remember = true;
 
   @override
   void dispose() {
@@ -45,55 +48,109 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
     }
   }
 
+  void _goRegister() {
+    final from = widget.redirectTo;
+    context.go(
+      from == null
+          ? RoutePaths.register
+          : '${RoutePaths.register}?from=${Uri.encodeComponent(from)}',
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final isLoading = ref.watch(authControllerProvider).isLoading;
 
     return Scaffold(
-      appBar: AppBar(title: const Text(AppStrings.loginTitle)),
+      backgroundColor: AppColors.background,
       body: SafeArea(
         child: SingleChildScrollView(
-          padding: const EdgeInsets.all(AppSpacing.xl),
+          padding: const EdgeInsets.fromLTRB(24, 8, 24, 24),
           child: Form(
             key: _formKey,
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                const Icon(
-                  Icons.travel_explore_rounded,
-                  size: 64,
-                  color: AppColors.primary,
+                AuthLogoHeader(
+                  onBack: context.canPop() ? () => context.pop() : null,
+                ),
+                const SizedBox(height: AppSpacing.xxl),
+                Text(
+                  'Welcome Back!',
+                  style: AppTypography.josefin(
+                    fontSize: 26,
+                    fontWeight: FontWeight.w700,
+                    color: AppColors.textPrimary,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  'Sign in to your account',
+                  style: AppTypography.lato(
+                    fontSize: 14,
+                    color: AppColors.textSecondary,
+                  ),
                 ),
                 const SizedBox(height: AppSpacing.xl),
-                TextFormField(
+                AuthField(
+                  label: 'Email',
                   controller: _emailController,
+                  hint: 'abisolasherif23@gmail.com',
+                  icon: Icons.mail_outline_rounded,
                   keyboardType: TextInputType.emailAddress,
-                  autofillHints: const [AutofillHints.email],
-                  decoration:
-                      const InputDecoration(hintText: AppStrings.email),
-                  validator: (value) =>
-                      value == null || !value.contains('@') || !value.contains('.')
+                  validator: (v) =>
+                      v == null || !v.contains('@') || !v.contains('.')
                           ? AppStrings.emailInvalid
                           : null,
                 ),
                 const SizedBox(height: AppSpacing.lg),
-                TextFormField(
+                AuthField(
+                  label: 'Password',
                   controller: _passwordController,
-                  obscureText: _obscure,
-                  decoration: InputDecoration(
-                    hintText: AppStrings.password,
-                    suffixIcon: IconButton(
-                      onPressed: () => setState(() => _obscure = !_obscure),
-                      icon: Icon(
-                        _obscure
-                            ? Icons.visibility_outlined
-                            : Icons.visibility_off_outlined,
+                  hint: '••••••••••••',
+                  icon: Icons.lock_outline_rounded,
+                  obscure: _obscure,
+                  onToggleObscure: () => setState(() => _obscure = !_obscure),
+                  validator: (v) => v == null || v.length < 6
+                      ? AppStrings.passwordTooShort
+                      : null,
+                ),
+                const SizedBox(height: AppSpacing.sm),
+                Align(
+                  alignment: Alignment.centerRight,
+                  child: GestureDetector(
+                    onTap: () => context.push(RoutePaths.passwordReset),
+                    child: Text(
+                      'Forgot Password?',
+                      style: AppTypography.lato(
+                        fontSize: 13,
+                        fontWeight: FontWeight.w600,
+                        color: AppColors.primary,
                       ),
                     ),
                   ),
-                  validator: (value) => value == null || value.length < 6
-                      ? AppStrings.passwordTooShort
-                      : null,
+                ),
+                const SizedBox(height: AppSpacing.sm),
+                Row(
+                  children: [
+                    SizedBox(
+                      width: 22,
+                      height: 22,
+                      child: Checkbox(
+                        value: _remember,
+                        shape: const CircleBorder(),
+                        onChanged: (v) => setState(() => _remember = v ?? false),
+                      ),
+                    ),
+                    const SizedBox(width: AppSpacing.sm),
+                    Text(
+                      'Remember Me',
+                      style: AppTypography.lato(
+                        fontSize: 14,
+                        color: AppColors.textPrimary,
+                      ),
+                    ),
+                  ],
                 ),
                 const SizedBox(height: AppSpacing.xl),
                 FilledButton(
@@ -104,32 +161,44 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                           height: 22,
                           child: CircularProgressIndicator(strokeWidth: 2),
                         )
-                      : const Text(AppStrings.loginCta),
+                      : const Text('Log in'),
                 ),
-                const SizedBox(height: AppSpacing.md),
-                TextButton(
-                  onPressed: () {
-                    final from = widget.redirectTo;
-                    context.go(
-                      from == null
-                          ? RoutePaths.register
-                          : '${RoutePaths.register}?from=${Uri.encodeComponent(from)}',
-                    );
-                  },
-                  child: const Text(AppStrings.noAccount),
+                const SizedBox(height: AppSpacing.xl),
+                const SocialRow(caption: 'or continue with'),
+                const SizedBox(height: AppSpacing.xl),
+                Center(
+                  child: Wrap(
+                    alignment: WrapAlignment.center,
+                    children: [
+                      Text(
+                        "Don't have an account? ",
+                        style: AppTypography.lato(
+                          fontSize: 14,
+                          color: AppColors.textPrimary,
+                        ),
+                      ),
+                      GestureDetector(
+                        onTap: _goRegister,
+                        child: Text(
+                          'Sign Up.',
+                          style: AppTypography.lato(
+                            fontSize: 14,
+                            fontWeight: FontWeight.w700,
+                            color: AppColors.primary,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
                 const SizedBox(height: AppSpacing.lg),
-                // Gợi ý tài khoản demo cho người dùng thử nhanh
-                Container(
-                  padding: const EdgeInsets.all(AppSpacing.lg),
-                  decoration: BoxDecoration(
-                    color: AppColors.primaryLight,
-                    borderRadius: BorderRadius.circular(AppRadius.md),
-                  ),
-                  child: const Text(
-                    'Tài khoản dùng thử:\nEmail: demo@travel.vn — Mật khẩu: 123456',
-                    textAlign: TextAlign.center,
-                    style: TextStyle(color: AppColors.primaryDark),
+                Center(
+                  child: Text(
+                    'Demo: demo@travel.vn / 123456',
+                    style: AppTypography.lato(
+                      fontSize: 12,
+                      color: AppColors.textSecondary,
+                    ),
                   ),
                 ),
               ],

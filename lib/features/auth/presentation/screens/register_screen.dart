@@ -4,8 +4,11 @@ import 'package:go_router/go_router.dart';
 
 import '../../../../app/router/route_paths.dart';
 import '../../../../core/constants/app_strings.dart';
+import '../../../../core/theme/app_colors.dart';
 import '../../../../core/theme/app_spacing.dart';
+import '../../../../core/theme/app_typography.dart';
 import '../providers/auth_controller.dart';
+import '../widgets/auth_widgets.dart';
 
 class RegisterScreen extends ConsumerStatefulWidget {
   const RegisterScreen({super.key, this.redirectTo});
@@ -21,18 +24,28 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
   final _nameController = TextEditingController();
   final _emailController = TextEditingController();
   final _passwordController = TextEditingController();
+  final _confirmController = TextEditingController();
   bool _obscure = true;
+  bool _obscure2 = true;
+  bool _accept = false;
 
   @override
   void dispose() {
     _nameController.dispose();
     _emailController.dispose();
     _passwordController.dispose();
+    _confirmController.dispose();
     super.dispose();
   }
 
   Future<void> _submit() async {
     if (!_formKey.currentState!.validate()) return;
+    if (!_accept) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Vui lòng đồng ý điều khoản để tiếp tục.')),
+      );
+      return;
+    }
     try {
       final bonus = await ref.read(authControllerProvider.notifier).register(
             _nameController.text,
@@ -43,7 +56,13 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(content: Text(AppStrings.signupBonusMsg(bonus))),
       );
-      context.go(widget.redirectTo ?? RoutePaths.home);
+      // Có đích chuyển hướng (vào màn cần đăng nhập) → đi thẳng; nếu không,
+      // dẫn qua luồng xác minh email + thiết lập hồ sơ.
+      if (widget.redirectTo != null) {
+        context.go(widget.redirectTo!);
+      } else {
+        context.push(RoutePaths.emailVerification);
+      }
     } catch (error) {
       if (!mounted) return;
       ScaffoldMessenger.of(context)
@@ -56,53 +75,126 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
     final isLoading = ref.watch(authControllerProvider).isLoading;
 
     return Scaffold(
-      appBar: AppBar(title: const Text(AppStrings.registerTitle)),
+      backgroundColor: AppColors.background,
       body: SafeArea(
         child: SingleChildScrollView(
-          padding: const EdgeInsets.all(AppSpacing.xl),
+          padding: const EdgeInsets.fromLTRB(24, 8, 24, 24),
           child: Form(
             key: _formKey,
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                TextFormField(
+                AuthLogoHeader(
+                  onBack: context.canPop() ? () => context.pop() : null,
+                ),
+                const SizedBox(height: AppSpacing.xl),
+                Text(
+                  'Create an account.',
+                  style: AppTypography.josefin(
+                    fontSize: 24,
+                    fontWeight: FontWeight.w700,
+                    color: AppColors.textPrimary,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  'Sign up for a great and amazing travel experience.',
+                  style: AppTypography.lato(
+                    fontSize: 14,
+                    color: AppColors.textSecondary,
+                  ),
+                ),
+                const SizedBox(height: AppSpacing.xl),
+                AuthField(
+                  label: 'Full Name',
                   controller: _nameController,
+                  hint: 'Alabi Sherif Abisola',
                   textCapitalization: TextCapitalization.words,
-                  decoration:
-                      const InputDecoration(hintText: AppStrings.displayName),
-                  validator: (value) => value == null || value.trim().isEmpty
+                  validator: (v) => v == null || v.trim().isEmpty
                       ? AppStrings.nameRequired
                       : null,
                 ),
                 const SizedBox(height: AppSpacing.lg),
-                TextFormField(
+                AuthField(
+                  label: 'Email',
                   controller: _emailController,
+                  hint: 'abisolasherif23@gmail.com',
                   keyboardType: TextInputType.emailAddress,
-                  decoration:
-                      const InputDecoration(hintText: AppStrings.email),
-                  validator: (value) =>
-                      value == null || !value.contains('@') || !value.contains('.')
+                  validator: (v) =>
+                      v == null || !v.contains('@') || !v.contains('.')
                           ? AppStrings.emailInvalid
                           : null,
                 ),
                 const SizedBox(height: AppSpacing.lg),
-                TextFormField(
+                AuthField(
+                  label: 'Password',
                   controller: _passwordController,
-                  obscureText: _obscure,
-                  decoration: InputDecoration(
-                    hintText: AppStrings.password,
-                    suffixIcon: IconButton(
-                      onPressed: () => setState(() => _obscure = !_obscure),
-                      icon: Icon(
-                        _obscure
-                            ? Icons.visibility_outlined
-                            : Icons.visibility_off_outlined,
-                      ),
-                    ),
-                  ),
-                  validator: (value) => value == null || value.length < 6
+                  hint: 'Enter password',
+                  icon: Icons.lock_outline_rounded,
+                  obscure: _obscure,
+                  onToggleObscure: () => setState(() => _obscure = !_obscure),
+                  validator: (v) => v == null || v.length < 6
                       ? AppStrings.passwordTooShort
                       : null,
+                ),
+                const SizedBox(height: AppSpacing.lg),
+                AuthField(
+                  label: 'Confirm Password',
+                  controller: _confirmController,
+                  hint: 'Confirm password',
+                  icon: Icons.lock_outline_rounded,
+                  obscure: _obscure2,
+                  onToggleObscure: () => setState(() => _obscure2 = !_obscure2),
+                  validator: (v) => v != _passwordController.text
+                      ? 'Mật khẩu nhập lại không khớp.'
+                      : null,
+                ),
+                const SizedBox(height: AppSpacing.md),
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    SizedBox(
+                      width: 22,
+                      height: 22,
+                      child: Checkbox(
+                        value: _accept,
+                        shape: const CircleBorder(),
+                        onChanged: (v) => setState(() => _accept = v ?? false),
+                      ),
+                    ),
+                    const SizedBox(width: AppSpacing.sm),
+                    Expanded(
+                      child: Text.rich(
+                        TextSpan(
+                          style: AppTypography.lato(
+                            fontSize: 13,
+                            color: AppColors.textPrimary,
+                          ),
+                          children: [
+                            const TextSpan(
+                                text: 'I confirm i am 18 or older and accept the '),
+                            TextSpan(
+                              text: 'Terms of Services',
+                              style: AppTypography.lato(
+                                fontSize: 13,
+                                fontWeight: FontWeight.w600,
+                                color: AppColors.primary,
+                              ),
+                            ),
+                            const TextSpan(text: ' and '),
+                            TextSpan(
+                              text: 'Privacy Policies.',
+                              style: AppTypography.lato(
+                                fontSize: 13,
+                                fontWeight: FontWeight.w600,
+                                color: AppColors.primary,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
                 const SizedBox(height: AppSpacing.xl),
                 FilledButton(
@@ -113,20 +205,10 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                           height: 22,
                           child: CircularProgressIndicator(strokeWidth: 2),
                         )
-                      : const Text(AppStrings.registerCta),
+                      : const Text('Sign up'),
                 ),
-                const SizedBox(height: AppSpacing.md),
-                TextButton(
-                  onPressed: () {
-                    final from = widget.redirectTo;
-                    context.go(
-                      from == null
-                          ? RoutePaths.login
-                          : '${RoutePaths.login}?from=${Uri.encodeComponent(from)}',
-                    );
-                  },
-                  child: const Text(AppStrings.haveAccount),
-                ),
+                const SizedBox(height: AppSpacing.xl),
+                const SocialRow(caption: 'or register with'),
               ],
             ),
           ),

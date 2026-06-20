@@ -57,3 +57,5 @@ flutter:
 
   assets:
     - assets/mock/
+    - assets/images/splash/
+    - assets/images/onboarding/

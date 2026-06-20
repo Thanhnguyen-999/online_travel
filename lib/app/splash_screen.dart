@@ -2,13 +2,15 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
-import '../core/constants/app_strings.dart';
+import '../core/providers/core_providers.dart';
+import '../core/storage/local_storage.dart';
 import '../core/theme/app_colors.dart';
-import '../core/theme/app_spacing.dart';
+import '../core/theme/app_typography.dart';
 import '../features/auth/presentation/providers/auth_controller.dart';
 import 'router/route_paths.dart';
 
-/// Chờ khôi phục phiên đăng nhập rồi vào trang chủ.
+/// Splash TravelSafe — nền biển + logo. Chờ khôi phục phiên đăng nhập rồi
+/// điều hướng: lần đầu → onboarding, các lần sau → trang chủ.
 class SplashScreen extends ConsumerStatefulWidget {
   const SplashScreen({super.key});
 
@@ -18,53 +20,73 @@ class SplashScreen extends ConsumerStatefulWidget {
 
 class _SplashScreenState extends ConsumerState<SplashScreen> {
   bool _navigated = false;
+  bool _minElapsed = false;
 
-  void _goHome() {
-    if (_navigated || !mounted) return;
+  @override
+  void initState() {
+    super.initState();
+    // Giữ splash hiển thị tối thiểu ~1.6s cho trọn thương hiệu.
+    Future.delayed(const Duration(milliseconds: 1600), () {
+      if (!mounted) return;
+      setState(() => _minElapsed = true);
+      _maybeNavigate();
+    });
+  }
+
+  void _maybeNavigate() {
+    if (_navigated || !mounted || !_minElapsed) return;
+    if (ref.read(authControllerProvider).isLoading) return;
     _navigated = true;
-    context.go(RoutePaths.home);
+
+    final seenOnboarding =
+        ref.read(localStorageProvider).getBool(StorageKeys.onboardingSeen);
+    context.go(seenOnboarding ? RoutePaths.home : RoutePaths.onboarding);
   }
 
   @override
   Widget build(BuildContext context) {
-    final auth = ref.watch(authControllerProvider);
-    if (!auth.isLoading) {
-      WidgetsBinding.instance.addPostFrameCallback((_) => _goHome());
-    }
+    ref.listen(authControllerProvider, (_, _) => _maybeNavigate());
 
     return Scaffold(
-      backgroundColor: AppColors.primary,
-      body: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Container(
-              padding: const EdgeInsets.all(AppSpacing.xl),
-              decoration: BoxDecoration(
-                color: Colors.white.withValues(alpha: 0.15),
-                shape: BoxShape.circle,
-              ),
-              child: const Icon(
-                Icons.travel_explore_rounded,
-                size: 72,
-                color: Colors.white,
+      body: Stack(
+        fit: StackFit.expand,
+        children: [
+          Image.asset('assets/images/splash/bg.jpg', fit: BoxFit.cover),
+          // Lớp phủ xanh để chữ nổi rõ trên ảnh.
+          DecoratedBox(
+            decoration: BoxDecoration(
+              gradient: LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: [
+                  AppColors.primaryDark.withValues(alpha: 0.55),
+                  AppColors.primary.withValues(alpha: 0.35),
+                ],
               ),
             ),
-            const SizedBox(height: AppSpacing.xl),
-            Text(
-              AppStrings.appName,
-              style: Theme.of(context).textTheme.headlineMedium?.copyWith(
-                    color: Colors.white,
+          ),
+          Center(
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text(
+                  'TravelSafe',
+                  style: AppTypography.josefin(
+                    fontSize: 34,
                     fontWeight: FontWeight.w700,
+                    color: Colors.white,
                   ),
+                ),
+                const SizedBox(width: 6),
+                Image.asset(
+                  'assets/images/splash/logo.png',
+                  width: 40,
+                  height: 40,
+                ),
+              ],
             ),
-            const SizedBox(height: AppSpacing.sm),
-            Text(
-              AppStrings.splashTagline,
-              style: const TextStyle(color: Colors.white70),
-            ),
-          ],
-        ),
+          ),
+        ],
       ),
     );
   }
